@@ -1,0 +1,174 @@
+@model TRUST.Models.VerificationsViewModel
+@{
+    ViewData["Title"] = "Admin: verifications";
+
+    var reasons = new[] { "Photo is unclear", "ID or passport is not visible",
+                          "Face doesn't match the profile photo", "Documents look edited or fake", "Other" };
+
+    string IdText(string t) => t switch
+    {
+        "SA_ID" => "South African ID",
+        "Passport" => "Passport",
+        "None" => "No ID or passport",
+        _ => "Not given"
+    };
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .v-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 24px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .v-img {
+        width: 100%;
+        height: 260px;
+        object-fit: contain;
+        background: #0f172a;
+        border-radius: 14px;
+    }
+
+    .v-missing {
+        height: 260px;
+        border-radius: 14px;
+        background: #f1f5f9;
+        color: #94a3b8;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .v-label {
+        font-size: .8rem;
+        font-weight: 600;
+        color: #64748b;
+        margin-bottom: 6px;
+    }
+</style>
+
+<div class="container py-4">
+
+    <h2 class="fw-bold mb-3"><i class="bi bi-shield-lock me-2"></i> Admin</h2>
+
+    <ul class="nav nav-pills mb-4">
+        
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Index">Reported ads</a></li>
+        <li class="nav-item"><a class="nav-link active" asp-controller="Admin" asp-action="Verifications">Verifications</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Users">Users</a></li>
+        <li class="nav-item"><a class="nav-link " asp-controller="AdminBlocks" asp-action="Index">Block reports</a></li>
+        <li class="nav-item"><a class="nav-link " asp-controller="AdminReviews" asp-action="Index">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminComments" asp-action="Index">Comments @await Component.InvokeAsync("AdminCount", new { kind = "comments" })</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminComments" asp-action="Index">Comments @await Component.InvokeAsync("AdminCount", new { kind = "comments" })</a></li>
+    </ul>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-warning">@TempData["Error"]</div>
+    }
+
+    <div class="alert alert-light border small">
+        <i class="bi bi-eye-slash me-1"></i>
+        These photos are private and only admins can see them. Check that the face matches the profile photo and that
+        the ID or passport is held up and readable. When you approve someone, their selfie and ID photo are deleted.
+    </div>
+
+    @if (Model.Items.Count == 0)
+    {
+        <div class="v-card text-center py-5">
+            <i class="bi bi-check2-circle" style="font-size:3rem; color:#22c55e;"></i>
+            <h5 class="fw-bold mt-3">Nothing to review</h5>
+            <p class="text-muted mb-0">No one is waiting for verification right now.</p>
+        </div>
+    }
+    else
+    {
+        <div class="d-flex flex-column gap-4">
+            @foreach (var item in Model.Items)
+            {
+                <div class="v-card">
+
+                    <div class="d-flex justify-content-between flex-wrap gap-2 mb-3">
+                        <div>
+                            <h5 class="fw-bold mb-0">@item.Name</h5>
+                            <div class="text-muted small">
+                                @item.Email
+                                @if (!string.IsNullOrEmpty(item.Location)) { <span> • @item.Location</span> }
+                                @if (item.CreatedAt != null) { <span> • joined @item.CreatedAt.Value.ToString("d MMM yyyy")</span> }
+                            </div>
+                        </div>
+                        <div>
+                            <span class="badge @(item.IdType == "None" ? "bg-warning text-dark" : "bg-primary")">@IdText(item.IdType)</span>
+                        </div>
+                    </div>
+
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-4">
+                            <div class="v-label">Profile photo</div>
+                            <img src="@item.ProfilePhotoUrl" alt="Profile photo" class="v-img" />
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="v-label">Selfie holding ID</div>
+                            @if (item.HasSelfie)
+                            {
+                                <img src="@Url.Action("Document", "Admin", new { uid = item.Uid, kind = "selfie" })" alt="Selfie" class="v-img" />
+                            }
+                            else
+                            {
+                                <div class="v-missing">No selfie on file</div>
+                            }
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="v-label">ID document photo</div>
+                            @if (item.HasIdDocument)
+                            {
+                                <img src="@Url.Action("Document", "Admin", new { uid = item.Uid, kind = "iddoc" })" alt="ID document" class="v-img" />
+                            }
+                            else
+                            {
+                                <div class="v-missing">Not uploaded</div>
+                            }
+                        </div>
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-3 align-items-start">
+
+                        <form asp-action="ApproveVerification" method="post" class="m-0">
+                            <input type="hidden" name="uid" value="@item.Uid" />
+                            <button type="submit" class="btn btn-success rounded-pill px-4">
+                                <i class="bi bi-patch-check-fill me-1"></i> Approve
+                            </button>
+                        </form>
+
+                        <form asp-action="RejectVerification" method="post" class="m-0 d-flex flex-wrap gap-2 flex-grow-1">
+                            <input type="hidden" name="uid" value="@item.Uid" />
+                            <select name="reason" class="form-select w-auto" required>
+                                <option value="">Reason for rejecting...</option>
+                                @foreach (var r in reasons)
+                                {
+                                    <option value="@r">@r</option>
+                                }
+                            </select>
+                            <input type="text" name="note" maxlength="200" class="form-control w-auto flex-grow-1"
+                                   placeholder="Note for the user (optional)" />
+                            <button type="submit" class="btn btn-outline-danger rounded-pill px-4">Reject</button>
+                        </form>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

@@ -1,0 +1,199 @@
+@model TRUST.Models.SafetyCheckerViewModel
+<link rel="stylesheet" href="~/css/safety.css" asp-append-version="true" />
+@{
+    ViewData["Title"] = "Is it a scam?";
+
+    var r = Model.Result;
+
+    string Colour(string level) => level switch
+    {
+        "High" => "danger",
+        "Medium" => "warning",
+        "Low" => "info",
+        _ => "success"
+    };
+
+    string LevelText(string level) => level switch
+    {
+        "High" => "High risk",
+        "Medium" => "Be careful",
+        "Low" => "A few warning signs",
+        _ => "No common warning signs found"
+    };
+}
+
+<div class="text-center py-3">
+    <h1 class="fw-bold display-6">Is it a scam?</h1>
+    <p class="text-muted mb-0">
+        Paste a WhatsApp message, SMS, email, online ad or link. We'll point out the warning signs.
+    </p>
+</div>
+
+<div class="check-card mx-auto" style="max-width: 820px;">
+
+    <form asp-controller="Safety" asp-action="Index" method="post">
+
+        <textarea asp-for="Text" id="messageBox" rows="7" maxlength="3000" class="form-control"
+                  placeholder="Paste the message, ad or link here..."></textarea>
+        <span asp-validation-for="Text" class="text-danger small"></span>
+
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mt-3">
+            <div class="small text-muted">
+                Try an example:
+                <button type="button" class="btn btn-link btn-sm p-0 ms-1" data-example="pop">Overpayment</button> ·
+                <button type="button" class="btn btn-link btn-sm p-0" data-example="prize">Prize SMS</button> ·
+                <button type="button" class="btn btn-link btn-sm p-0" data-example="normal">Normal ad reply</button>
+            </div>
+
+            <button type="submit" class="btn btn-primary rounded-pill px-4 py-2">
+                <i class="bi bi-shield-check me-1"></i> Check it
+            </button>
+        </div>
+
+        <div class="small text-muted mt-3">
+            <i class="bi bi-lock me-1"></i>
+            Nothing you paste is saved. Please don't paste passwords, PINs or bank card numbers.
+        </div>
+    </form>
+</div>
+@if (Model.RequiresLogin)
+{
+    <div class="check-card mx-auto mt-4 text-center" style="max-width: 820px;">
+        <i class="bi bi-lock-fill fs-1 text-primary"></i>
+        <h5 class="fw-bold mt-2">Create a free account to see your result</h5>
+        <p class="text-muted">It takes a minute. Sign up or log in and we'll show you the warning signs we found.</p>
+        <a asp-controller="Account" asp-action="Register" class="btn btn-primary rounded-pill px-4">Sign up</a>
+        <a asp-controller="Account" asp-action="Login" asp-route-returnUrl="@Url.Action("Index", "Safety")" class="btn btn-outline-primary rounded-pill px-4">Log in</a>
+    </div>
+}
+
+@if (r != null)
+{
+    <div class="mx-auto mt-4" style="max-width: 820px;">
+
+        <!-- ================= RESULT ================= -->
+        <div class="alert alert-@Colour(r.Level) result-head" role="alert">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+                <h4 class="alert-heading fw-bold mb-0">@LevelText(r.Level)</h4>
+                <span class="fw-semibold">Warning score: @r.Score / 100</span>
+            </div>
+
+            <div class="progress mb-3" style="height:10px;">
+                <div class="progress-bar bg-@Colour(r.Level)" style="width:@(r.Score)%"></div>
+            </div>
+
+            <p class="mb-0">@r.Headline</p>
+        </div>
+
+        <!-- ================= WARNING SIGNS ================= -->
+        @if (r.Findings.Count > 0)
+        {
+            <div class="check-card mb-3">
+                <h5 class="fw-bold mb-3">Warning signs we found</h5>
+
+                @foreach (var f in r.Findings)
+                {
+                    <div class="finding">
+                        <div class="fw-semibold"><i class="bi bi-exclamation-circle-fill text-danger me-2"></i>@f.Title</div>
+                        <div class="text-muted small">@f.Explanation</div>
+                        @if (!string.IsNullOrEmpty(f.Matched))
+                        {
+                            <div class="small mt-1">Found: <span class="matched">“@f.Matched”</span></div>
+                        }
+                    </div>
+                }
+            </div>
+        }
+
+        <!-- ================= LINKS ================= -->
+        @if (r.Links.Count > 0)
+        {
+            <div class="check-card mb-3">
+                <h5 class="fw-bold mb-3">Links in this message</h5>
+
+                @foreach (var l in r.Links)
+                {
+                    <div class="finding">
+                        <div class="fw-semibold text-break">
+                            @if (l.Suspicious)
+                            {
+                                <i class="bi bi-x-octagon-fill text-danger me-2"></i>
+                            }
+                            else
+                            {
+                                <i class="bi bi-question-circle-fill text-secondary me-2"></i>
+                            }
+                            @l.Url
+                        </div>
+
+                        @if (l.Suspicious)
+                        {
+                            <ul class="small text-muted mb-0 mt-1">
+                                @foreach (var w in l.Warnings)
+                                {
+                                    <li>@w</li>
+                                }
+                            </ul>
+                        }
+                        else
+                        {
+                            <div class="small text-muted">
+                                We didn't spot a trick in this address, but we can't tell if the website is genuine.
+                                Never enter bank or ID details after tapping a link in a message.
+                            </div>
+                        }
+                    </div>
+                }
+
+                @if (r.HasZaDomain)
+                {
+                    <div class="small mt-3 p-3 bg-light rounded">
+                        <strong>Reporting a fake South African website:</strong> addresses ending in
+                        <code>.co.za</code>, <code>.org.za</code>, <code>.web.za</code> or <code>.net.za</code> can be reported to
+                        the ZA Registry Consortium (ZARC). See the <a asp-controller="Safety" asp-action="Resources">Get help</a> page.
+                    </div>
+                }
+            </div>
+        }
+
+        <!-- ================= WHAT TO DO ================= -->
+        <div class="check-card mb-3">
+            <h5 class="fw-bold mb-3">What to do</h5>
+
+            <ul class="mb-0">
+                @foreach (var a in r.Advice)
+                {
+                    <li class="mb-2">@a</li>
+                }
+                <li class="mb-2">Never pay before you've seen and checked the item yourself.</li>
+                <li class="mb-2">Check payments in your own banking app. A screenshot is not proof of payment.</li>
+                <li class="mb-2">Not sure? Ask a friend or family member before you act.</li>
+            </ul>
+        </div>
+
+        @if (r.Level == "High" || r.Level == "Medium")
+        {
+            <div class="alert alert-light border">
+                <strong>Already paid or shared your details?</strong> Act quickly.
+                <a asp-controller="Safety" asp-action="BeenScammed" class="fw-semibold">See what to do now &rarr;</a>
+            </div>
+        }
+    </div>
+}
+
+<div class="mx-auto mt-5" style="max-width: 820px;">
+    <h5 class="fw-bold mb-3">How does this work?</h5>
+    <p class="text-muted small mb-2">
+        The checker looks for patterns that show up again and again in South African scams, such as asking for a
+        deposit first, fake proof of payment, prize messages, fake bank links and people who "can't meet".
+        It uses fixed rules, not artificial intelligence, so every warning comes with a reason you can read and judge for yourself.
+    </p>
+    <p class="text-muted small mb-0">
+        It can miss new tricks, and it can sometimes flag a genuine message. Treat it as a second opinion,
+        not a guarantee. <strong>No result means "safe".</strong>
+    </p>
+</div>
+
+@section Scripts {
+    <script src="~/js/safety-checker.js" asp-append-version="true"></script>
+}

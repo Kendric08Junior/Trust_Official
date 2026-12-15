@@ -1,0 +1,443 @@
+﻿@{
+    ViewData["Title"] = "TRUST Mobile Apps";
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    /* ================= HERO ================= */
+    .apps-hero {
+        position: relative;
+        border-radius: 24px;
+        padding: 80px 56px;
+        color: #fff;
+        background: linear-gradient(135deg, #2563eb, #7c3aed);
+        box-shadow: 0 20px 50px rgba(37,99,235,0.25);
+        overflow: hidden;
+    }
+
+        .apps-hero::before {
+            content: "";
+            position: absolute;
+            width: 420px;
+            height: 420px;
+            background: rgba(255,255,255,0.10);
+            border-radius: 50%;
+            top: -140px;
+            right: -140px;
+            filter: blur(60px);
+        }
+
+    .hero-title {
+        font-size: 2.8rem;
+        font-weight: 800;
+        letter-spacing: -1px;
+    }
+
+    .hero-sub {
+        font-size: 1.15rem;
+        opacity: 0.95;
+    }
+
+    .soon-pill {
+        display: inline-block;
+        background: #fff;
+        color: #2563eb;
+        font-weight: 700;
+        border-radius: 50px;
+        padding: 12px 28px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    /* ================= PHONE MOCKUP ================= */
+    .phone-frame {
+        width: 250px;
+        margin: 0 auto;
+        padding: 10px;
+        background: #0f172a;
+        border-radius: 36px;
+        box-shadow: 0 25px 40px rgba(0,0,0,0.35);
+        position: relative;
+    }
+
+    .phone-notch {
+        position: absolute;
+        top: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 70px;
+        height: 16px;
+        background: #0f172a;
+        border-radius: 0 0 12px 12px;
+        z-index: 2;
+    }
+
+    .phone-screen {
+        background: #f4f6f9;
+        border-radius: 28px;
+        padding: 30px 14px 16px;
+        text-align: left;
+        color: #0f172a;
+    }
+
+    .phone-brand {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-weight: 800;
+        font-size: .95rem;
+        margin-bottom: 10px;
+    }
+
+        .phone-brand img {
+            height: 22px;
+        }
+
+        .phone-brand span span {
+            color: #2563eb;
+        }
+
+    .phone-search {
+        background: #fff;
+        border-radius: 50px;
+        padding: 7px 12px;
+        font-size: .7rem;
+        color: #94a3b8;
+        margin-bottom: 10px;
+    }
+
+    .phone-ad {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        background: #fff;
+        border-radius: 14px;
+        padding: 8px;
+        margin-bottom: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+
+    .phone-ad-img {
+        width: 42px;
+        height: 42px;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #2563eb, #7c3aed);
+        flex-shrink: 0;
+    }
+
+    .phone-ad-title {
+        font-size: .72rem;
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    .phone-ad-price {
+        font-size: .72rem;
+        font-weight: 700;
+        color: #2563eb;
+    }
+
+    .phone-verified {
+        display: inline-block;
+        font-size: .58rem;
+        font-weight: 700;
+        background: #dcfce7;
+        color: #166534;
+        border-radius: 50px;
+        padding: 1px 7px;
+    }
+
+    .phone-chat {
+        background: #2563eb;
+        color: #fff;
+        font-size: .68rem;
+        border-radius: 14px 14px 14px 4px;
+        padding: 8px 10px;
+        margin-top: 10px;
+        width: 85%;
+    }
+
+    /* ================= STORE CARDS ================= */
+    .store-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 40px 30px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+        transition: .3s;
+    }
+
+        .store-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.10);
+        }
+
+    .store-title {
+        font-weight: 700;
+        font-size: 1.2rem;
+        color: #0f172a;
+        margin-bottom: 22px;
+    }
+
+    .store-badge {
+        max-width: 190px;
+    }
+
+    .store-soon {
+        pointer-events: none;
+        cursor: default;
+    }
+
+    .soon-label {
+        display: inline-block;
+        margin-top: 16px;
+        padding: 5px 14px;
+        border-radius: 50px;
+        background: #dbeafe;
+        color: #1e40af;
+        font-size: .8rem;
+        font-weight: 600;
+    }
+
+    /* ================= FEATURES ================= */
+    .section-title {
+        font-size: 1.8rem;
+        font-weight: 800;
+        color: #0f172a;
+        margin-bottom: 40px;
+    }
+
+    .feature-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 32px 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+        transition: .3s;
+        height: 100%;
+    }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.10);
+        }
+
+    .feature-icon {
+        width: 58px;
+        height: 58px;
+        margin: 0 auto 16px;
+        border-radius: 16px;
+        background: #eff6ff;
+        color: #2563eb;
+        font-size: 1.6rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .feature-title {
+        font-weight: 700;
+        font-size: 1.05rem;
+        color: #0f172a;
+    }
+
+    .feature-desc {
+        font-size: 0.9rem;
+        color: #64748b;
+    }
+
+    /* ================= SOCIALS ================= */
+    .social-section {
+        margin-top: 70px;
+        text-align: center;
+        background: #fff;
+        border-radius: 20px;
+        padding: 45px 25px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+    }
+
+        .social-section .section-title {
+            margin-bottom: 10px;
+        }
+
+    .social-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: #f1f5f9;
+        color: #0f172a;
+        text-decoration: none;
+        font-weight: 600;
+        border-radius: 50px;
+        padding: 12px 24px;
+        transition: .3s;
+    }
+
+        .social-btn:hover {
+            color: #fff;
+            background: linear-gradient(135deg, #2563eb, #7c3aed);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(37,99,235,0.3);
+        }
+
+    @@media (max-width: 768px) {
+        .apps-hero {
+            padding: 50px 28px;
+        }
+
+        .hero-title {
+            font-size: 2.1rem;
+        }
+    }
+</style>
+
+<div class="container py-5">
+
+    <!-- HERO -->
+    <div class="apps-hero mb-5">
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 text-lg-start text-center">
+                <div class="hero-title mb-3">
+                    TRUST Mobile Experience
+                </div>
+
+                <div class="hero-sub mb-4">
+                    Secure trading. AI verification. Instant messaging.
+                    Built for speed. Designed for trust.
+                </div>
+
+                <span class="soon-pill"> App coming soon</span>
+            </div>
+
+            <div class="col-lg-6 text-center mt-5 mt-lg-0">
+                <div class="phone-frame">
+                    <div class="phone-notch"></div>
+                    <div class="phone-screen">
+
+                        <div class="phone-brand">
+                            <img src="~/image/TRUST.png" alt="" />
+                            <span>TRUST<span>Market</span></span>
+                        </div>
+
+                        <div class="phone-search">Search items...</div>
+
+                        <div class="phone-ad">
+                            <div class="phone-ad-img"></div>
+                            <div>
+                                <div class="phone-ad-title">Samsung Galaxy S21</div>
+                                <div class="phone-ad-price">R6,500</div>
+                                <span class="phone-verified">✓ Verified seller</span>
+                            </div>
+                        </div>
+
+                        <div class="phone-ad">
+                            <div class="phone-ad-img"></div>
+                            <div>
+                                <div class="phone-ad-title">HP Laptop 15"</div>
+                                <div class="phone-ad-price">R4,200</div>
+                                <span class="phone-verified">✓ Verified seller</span>
+                            </div>
+                        </div>
+
+                        <div class="phone-chat">Hi, is this still available?</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- STORE CARDS -->
+    <div class="row g-4 mb-5 text-center">
+
+        <div class="col-md-6">
+            <div class="store-card">
+                <div class="store-title">
+                    <i class="bi bi-google-play text-success me-1"></i> Android Version
+                </div>
+
+                <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                     class="store-badge img-fluid store-soon" alt="Google Play">
+                <div><span class="soon-label">Coming soon</span></div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="store-card">
+                <div class="store-title">
+                    <i class="bi bi-apple me-1"></i> iOS Version
+                </div>
+
+                <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                     class="store-badge img-fluid store-soon" alt="App Store">
+                <div><span class="soon-label">Coming soon</span></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FEATURES -->
+    <div class="text-center section-title">
+        Why Download TRUST?
+    </div>
+
+    <div class="row g-4 text-center">
+
+        <div class="col-6 col-md-3">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="bi bi-shield-check"></i></div>
+                <div class="feature-title">AI Protection</div>
+                <div class="feature-desc">Advanced identity &amp; fraud detection</div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="bi bi-chat-dots"></i></div>
+                <div class="feature-title">Smart Messaging</div>
+                <div class="feature-desc">Real-time secure conversations</div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="bi bi-lightning-charge"></i></div>
+                <div class="feature-title">Fast Listings</div>
+                <div class="feature-desc">Post products in seconds</div>
+            </div>
+        </div>
+
+        <div class="col-6 col-md-3">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="bi bi-graph-up-arrow"></i></div>
+                <div class="feature-title">Trust Score</div>
+                <div class="feature-desc">Built-in reputation system</div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SOCIALS -->
+    <div class="social-section">
+        <div class="section-title">Follow Di-Core Labs</div>
+        <p class="text-muted mb-4">
+            TRUST is built by Di-Core Labs. Follow us to hear when the app launches.
+        </p>
+
+        <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a class="social-btn" href="https://www.instagram.com/di.corelabs" target="_blank" rel="noopener">
+                <i class="bi bi-instagram"></i> Instagram
+            </a>
+            <a class="social-btn" href="https://www.linkedin.com/company/dicorelabs" target="_blank" rel="noopener">
+                <i class="bi bi-linkedin"></i> LinkedIn
+            </a>
+            <a class="social-btn"
+               href="https://www.facebook.com/people/Dual-Core-Labs/pfbid0Ndb2g8dTknkqdDXf9mNJoDw3XzLxd6dLvqS5ERs3wwUicFg7qLvLyKwhqD8vt9ELl/"
+               target="_blank" rel="noopener">
+                <i class="bi bi-facebook"></i> Facebook
+            </a>
+        </div>
+    </div>
+
+</div>

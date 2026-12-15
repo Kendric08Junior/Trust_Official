@@ -1,0 +1,179 @@
+@model TRUST.Models.FlashViewModel
+@{
+    ViewData["Title"] = "Flash";
+
+    string VideoType(string url) =>
+        url.EndsWith(".webm", StringComparison.OrdinalIgnoreCase) ? "video/webm" : "video/mp4";
+}
+
+<style>
+    .flash-stage {
+        position: relative;
+        max-width: 480px;
+        height: calc(100vh - 140px);
+        margin: 0 auto;
+        border-radius: 20px;
+        overflow: hidden;
+        background: #000;
+        box-shadow: 0 20px 60px rgba(0,0,0,.25);
+    }
+
+    .flash-stage .flash-search-wrapper {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        background: transparent;
+        backdrop-filter: none;
+    }
+
+    .flash-stage .flash-viral-container { height: 100%; }
+    .flash-stage .flash-viral-item { height: 100%; }
+
+    .flash-mute {
+        position: absolute;
+        top: 70px;
+        right: 14px;
+        z-index: 6;
+        background: rgba(0,0,0,.45);
+        color: #fff;
+        border: none;
+        width: 38px;
+        height: 38px;
+        border-radius: 50%;
+    }
+
+    .flash-cond {
+        background: rgba(255,255,255,.2);
+        padding: 2px 10px;
+        border-radius: 999px;
+        font-size: .75rem;
+        margin-left: 6px;
+    }
+
+    .flash-action.active i { color: #ff2d55; }
+    .flash-action.save-btn.active i { color: #ffc107; }
+
+    .flash-empty {
+        color: #fff;
+        text-align: center;
+        padding: 40% 30px 0;
+    }
+
+    .comment-item .del-btn {
+        border: none;
+        background: transparent;
+        color: #94a3b8;
+    }
+
+    .comment-item .del-btn:hover { color: #dc2626; }
+</style>
+
+@Html.AntiForgeryToken()
+
+<div class="flash-stage">
+
+    <div id="flashSearchWrapper" class="flash-search-wrapper">
+        <div class="flash-search-bar">
+            <i class="bi bi-search"></i>
+            <input type="text" id="flashSearchInput" placeholder="Search products, brands, sellers..." />
+        </div>
+    </div>
+
+    <div id="flashFeed" class="flash-viral-container">
+
+        @if (Model.Ads.Count == 0)
+        {
+            <div class="flash-empty">
+                <i class="bi bi-camera-video" style="font-size:3rem;"></i>
+                <h5 class="mt-3">No videos yet</h5>
+                <p class="opacity-75">When sellers add a video to their ad, it shows up here.</p>
+            </div>
+        }
+
+        @foreach (var ad in Model.Ads)
+        {
+            var videoUrl = ad.VideoUrls[0];
+            var poster = ad.ImageUrls.FirstOrDefault() ?? "";
+            var searchText = $"{ad.Title} {ad.Brand} {ad.DeviceType} {ad.SellerName} {ad.Location}".ToLowerInvariant();
+            var liked = Model.LikedIds.Contains(ad.Id);
+            var saved = Model.SavedIds.Contains(ad.Id);
+
+            <div class="flash-viral-item" data-id="@ad.Id" data-search="@searchText">
+
+                <video class="flash-viral-video" muted loop playsinline preload="metadata" poster="@poster">
+                    <source src="@videoUrl" type="@VideoType(videoUrl)">
+                </video>
+
+                <button type="button" class="flash-mute" title="Sound">
+                    <i class="bi bi-volume-mute-fill"></i>
+                </button>
+
+                <div class="flash-actions">
+                    <button type="button" class="flash-action like-btn @(liked ? "active" : "")">
+                        <i class="bi bi-heart-fill"></i>
+                        <span class="like-count">@ad.Likes</span>
+                    </button>
+
+                    <button type="button" class="flash-action comment-btn">
+                        <i class="bi bi-chat-dots-fill"></i>
+                        <span class="comment-count">@ad.Comments</span>
+                    </button>
+
+                    <button type="button" class="flash-action save-btn @(saved ? "active" : "")">
+                        <i class="bi bi-bookmark-fill"></i>
+                        <span class="save-label">@(saved ? "Saved" : "Save")</span>
+                    </button>
+
+                    <button type="button" class="flash-action share-btn" data-title="@ad.Title">
+                        <i class="bi bi-share-fill"></i>
+                        <span>Share</span>
+                    </button>
+                </div>
+
+                <div class="flash-bottom">
+                    <div class="small opacity-75 mb-1">
+                        <i class="bi bi-person-circle me-1"></i>@ad.SellerName
+                        @if (Model.VerifiedSellerIds.Contains(ad.SellerId))
+                        {
+                            <span class="flash-verified ms-1"><i class="bi bi-patch-check-fill"></i> Verified</span>
+                        }
+                    </div>
+                    <a asp-action="Details" asp-route-id="@ad.Id" class="text-white text-decoration-none">
+                        <h5 class="fw-bold mb-1">@ad.Title</h5>
+                    </a>
+                    <div class="fw-bold">
+                        @($"R{ad.Price:N0}")
+                        @if (!string.IsNullOrEmpty(ad.Condition))
+                        {
+                            <span class="flash-cond">@ad.Condition</span>
+                        }
+                    </div>
+                    <div class="small opacity-75 mt-1">
+                        <i class="bi bi-geo-alt-fill me-1"></i>@ad.Location
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- COMMENT DRAWER -->
+<div id="commentDrawer" class="comment-drawer">
+    <div class="comment-header">
+        <strong>Comments</strong>
+        <button id="closeComments" class="btn-close"></button>
+    </div>
+
+    <div class="comment-body" id="commentList"></div>
+
+    <div class="comment-input">
+        <input type="text" id="commentInput" class="form-control" maxlength="300" placeholder="Add a comment..." />
+        <button type="button" id="commentSend" class="btn btn-primary btn-sm">Send</button>
+    </div>
+    <div id="commentError" class="text-danger small px-3 pb-2"></div>
+</div>
+
+@section Scripts {
+    <script src="~/js/flash.js" asp-append-version="true"></script>
+}

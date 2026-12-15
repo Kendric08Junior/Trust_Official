@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="auth-container">
+
+    <!-- App icon top-right -->
+    
+
+    <div class="auth-card">
+        <div class="auth-title">Login</div>
+        <img src="~/image/trust.png" alt="App Icon" class="app-icon-topright" />
+        <form asp-controller="Account" asp-action="Login" method="post">
+            @if (!ViewData.ModelState.IsValid)
+            {
+                <div class="alert alert-danger py-2" style="font-size:14px;">
+                    @Html.ValidationSummary(true)
+                </div>
+            }
+
+            <input name="email" type="email" class="form-control input-custom" placeholder="Email" required />
+            <input name="password" type="password" class="form-control input-custom" placeholder="Password" required />
+
+            <button type="submit" class="btn btn-primary-custom mt-3">Login</button>
+            <input type="hidden" name="returnUrl" value="@ViewBag.ReturnUrl" />
+        </form>
+
+        <!-- Links for Forgot Password & Create Account -->
+        <div class="auth-links mt-3">
+            <a asp-controller="Account" asp-action="ForgotPassword" class="link-babyblue">Forgot Password?</a>
+            <span class="mx-2">|</span>
+            <a asp-controller="Account" asp-action="Register" class="link-blue">Create Account</a>
+        </div>
+
+    </div>
+</div>

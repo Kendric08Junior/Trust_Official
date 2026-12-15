@@ -1,0 +1,49 @@
+﻿@model TRUST.Models.EditUserViewModel
+@{
+    ViewData["Title"] = "Admin: edit user";
+}
+
+<div class="container py-4" style="max-width:620px;">
+    <h3 class="fw-bold mb-3">Edit user</h3>
+
+    <form asp-action="EditUser" method="post" class="bg-white p-4 rounded-4 shadow-sm">
+        @Html.AntiForgeryToken()
+        <input type="hidden" asp-for="Uid" />
+        <input type="hidden" asp-for="Email" />
+
+        <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+        <div class="mb-3">
+            <label class="form-label small fw-semibold">Email</label>
+            <input class="form-control" value="@Model.Email" disabled />
+        </div>
+
+        <div class="row g-3 mb-3">
+            <div class="col-md-6">
+                <label asp-for="FirstName" class="form-label small fw-semibold"></label>
+                <input asp-for="FirstName" class="form-control" />
+                <span asp-validation-for="FirstName" class="text-danger small"></span>
+            </div>
+            <div class="col-md-6">
+                <label asp-for="LastName" class="form-label small fw-semibold"></label>
+                <input asp-for="LastName" class="form-control" />
+                <span asp-validation-for="LastName" class="text-danger small"></span>
+            </div>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Location" class="form-label small fw-semibold"></label>
+            <input asp-for="Location" class="form-control" />
+        </div>
+
+        <div class="form-check form-switch mb-4">
+            <input asp-for="IsVerified" class="form-check-input" />
+            <label asp-for="IsVerified" class="form-check-label">Verified badge</label>
+        </div>
+
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-success rounded-pill px-4">Save changes</button>
+            <a asp-action="Users" class="btn btn-outline-secondary rounded-pill px-4">Cancel</a>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,240 @@
+@model TRUST.Models.AdminViewModel
+@{
+    ViewData["Title"] = "Admin";
+
+    string Ago(DateTime utc)
+    {
+        var s = DateTime.UtcNow - utc;
+        if (s.TotalMinutes < 60) return $"{Math.Max(1, (int)s.TotalMinutes)} min ago";
+        if (s.TotalHours < 24) return $"{(int)s.TotalHours} h ago";
+        if (s.TotalDays < 30) return $"{(int)s.TotalDays} days ago";
+        return utc.ToString("d MMM yyyy");
+    }
+
+    string StatusText(string s) => s == "UnderReview" ? "Under review" : s;
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .stat-card {
+        background: #fff;
+        border-radius: 18px;
+        padding: 20px 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+        .stat-card .num {
+            font-size: 1.9rem;
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+    .report-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .report-thumb {
+        width: 110px;
+        height: 110px;
+        object-fit: cover;
+        border-radius: 14px;
+        background: #e2e8f0;
+    }
+
+    .report-thumb-empty {
+        width: 110px;
+        height: 110px;
+        border-radius: 14px;
+        background: #f1f5f9;
+        color: #cbd5e1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 2rem;
+    }
+
+    .reason-row {
+        border-left: 3px solid #fecaca;
+        padding: 4px 0 4px 12px;
+        margin-bottom: 8px;
+    }
+
+    .status-pill {
+        font-size: .75rem;
+        font-weight: 600;
+        padding: 3px 12px;
+        border-radius: 999px;
+        white-space: nowrap;
+    }
+
+    .status-Active {
+        background: #dcfce7;
+        color: #166534;
+    }
+
+    .status-UnderReview {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+
+    .status-Sold {
+        background: #e2e8f0;
+        color: #334155;
+    }
+
+    .status-Pending {
+        background: #fef9c3;
+        color: #854d0e;
+    }
+</style>
+
+<div class="container py-4">
+
+    <h2 class="fw-bold mb-3"><i class="bi bi-shield-lock me-2"></i> Admin</h2>
+
+    <ul class="nav nav-pills mb-4">
+        <li class="nav-item">
+            <a class="nav-link active" asp-action="Index">
+                Reported ads @await Component.InvokeAsync("AdminCount", new { kind = "reports" })
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" asp-action="Verifications">
+                Verifications
+                @if (Model.PendingVerifications > 0)
+                {
+                    <span class="badge bg-danger ms-1">@Model.PendingVerifications</span>
+                }
+            </a>
+        </li>
+        <li class="nav-item"><a class="nav-link" asp-action="Users">Users</a></li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="AdminBlocks" asp-action="Index">
+                Block reports @await Component.InvokeAsync("AdminCount", new { kind = "blocks" })
+            </a>
+        </li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminReviews" asp-action="Index">Reviews @await Component.InvokeAsync("AdminCount", new { kind = "reviews" })</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminComments" asp-action="Index">Comments @await Component.InvokeAsync("AdminCount", new { kind = "comments" })</a></li>
+    </ul>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <!-- ================= NUMBERS ================= -->
+    <div class="row g-3 mb-4">
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div class="num text-danger">@Model.OpenReports</div>
+                <div class="text-muted small">Open reports</div>
+            </div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div class="num">@Model.UnderReview</div>
+                <div class="text-muted small">Ads hidden for review</div>
+            </div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div class="num">@Model.ActiveAds</div>
+                <div class="text-muted small">Live ads</div>
+            </div>
+        </div>
+        <div class="col-6 col-lg-3">
+            <div class="stat-card">
+                <div class="num">@Model.TotalAds</div>
+                <div class="text-muted small">All ads</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= REPORTED ADS ================= -->
+    @if (Model.Items.Count == 0)
+    {
+        <div class="text-center py-5 report-card">
+            <i class="bi bi-check2-circle" style="font-size:3rem; color:#22c55e;"></i>
+            <h5 class="fw-bold mt-3">Nothing to review</h5>
+            <p class="text-muted mb-0">There are no open reports right now.</p>
+        </div>
+    }
+    else
+    {
+        <div class="d-flex flex-column gap-4">
+            @foreach (var item in Model.Items)
+            {
+                var ad = item.Ad;
+
+                <div class="report-card">
+                    <div class="d-flex gap-3 flex-wrap flex-md-nowrap">
+
+                        @if (ad.ImageUrls.Count > 0)
+                        {
+                            <img src="@ad.ImageUrls[0]" alt="@ad.Title" class="report-thumb" />
+                        }
+                        else
+                        {
+                            <div class="report-thumb-empty"><i class="bi bi-image"></i></div>
+                        }
+
+                        <div class="flex-grow-1">
+                            <div class="d-flex justify-content-between align-items-start gap-2">
+                                <div>
+                                    <h5 class="fw-bold mb-1">@ad.Title</h5>
+                                    <div class="text-muted small">
+                                        @($"R{ad.Price:N0}") • by @ad.SellerName • @ad.Location
+                                    </div>
+                                </div>
+                                <span class="status-pill status-@ad.Status">@StatusText(ad.Status)</span>
+                            </div>
+
+                            <div class="fw-semibold text-danger my-2">
+                                @item.Reports.Count @(item.Reports.Count == 1 ? "report" : "reports")
+                            </div>
+
+                            @foreach (var r in item.Reports)
+                            {
+                                <div class="reason-row">
+                                    <div class="fw-semibold small">@r.Reason <span class="text-muted fw-normal">• @Ago(r.CreatedAt)</span></div>
+                                    @if (!string.IsNullOrWhiteSpace(r.Details))
+                                    {
+                                        <div class="small text-muted">@r.Details</div>
+                                    }
+                                </div>
+                            }
+
+                            <div class="d-flex flex-wrap gap-2 mt-3">
+                                <a asp-controller="Buyers" asp-action="Details" asp-route-id="@ad.Id"
+                                   target="_blank" class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                                    <i class="bi bi-box-arrow-up-right me-1"></i> Open ad
+                                </a>
+
+                                <form asp-action="Dismiss" method="post" class="m-0">
+                                    <input type="hidden" name="adId" value="@ad.Id" />
+                                    <button type="submit" class="btn btn-success btn-sm rounded-pill px-3">
+                                        <i class="bi bi-check-lg me-1"></i> Keep ad live
+                                    </button>
+                                </form>
+
+                                <form asp-action="RemoveAd" method="post" class="m-0"
+                                      onsubmit="return confirm('Remove this ad?');">
+                                    <input type="hidden" name="adId" value="@ad.Id" />
+                                    <button type="submit" class="btn btn-danger btn-sm rounded-pill px-3">
+                                        <i class="bi bi-trash me-1"></i> Remove ad
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

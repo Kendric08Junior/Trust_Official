@@ -1,0 +1,108 @@
+@model TRUST.Models.BlockReportDetails
+@{
+    var r = Model.Report;
+    ViewData["Title"] = "Admin - Block report";
+}
+
+<style>
+    body { background: #f4f6f9; }
+    .report-card { background: #fff; border-radius: 20px; padding: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+    .status-pill { font-size: .75rem; font-weight: 600; padding: 3px 12px; border-radius: 999px; white-space: nowrap; }
+    .bs-New { background: #fee2e2; color: #991b1b; }
+    .bs-Investigating { background: #fef9c3; color: #854d0e; }
+    .bs-Closed { background: #e2e8f0; color: #334155; }
+    .transcript { max-height: 480px; overflow-y: auto; }
+    .bubble { max-width: 75%; padding: 8px 14px; border-radius: 14px; margin-bottom: 8px; }
+    .bubble.blocker { background: #dbeafe; margin-left: auto; }
+    .bubble.blocked { background: #f1f5f9; border: 1px solid #e2e8f0; }
+    .bubble .who { font-size: .72rem; color: #64748b; }
+    .bubble .msg { white-space: pre-wrap; overflow-wrap: anywhere; }
+</style>
+
+<div class="container py-4" style="max-width: 900px;">
+
+    <h2 class="fw-bold mb-3"><i class="bi bi-shield-lock me-2"></i> Admin</h2>
+
+    <ul class="nav nav-pills mb-4">
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Index">Reported ads</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Verifications">Verifications</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Users">Users</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminBlocks" asp-action="Index">Block reports</a></li>
+        <li class="nav-item"><a class="nav-link active" asp-controller="AdminReviews" asp-action="Index">Reviews</a></li>
+    </ul>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <a asp-action="Index" class="small text-decoration-none">&larr; All block reports</a>
+
+    <div class="report-card mt-2 mb-3">
+        <div class="d-flex justify-content-between align-items-start gap-2 flex-wrap">
+            <h4 class="fw-bold mb-0">@r.BlockedName was blocked by @r.BlockerName</h4>
+            <span class="status-pill bs-@r.Status">@r.Status</span>
+        </div>
+
+        <div class="row g-3 mt-1">
+            <div class="col-sm-6"><div class="text-muted small">Reason</div><div class="fw-semibold">@r.Reason</div></div>
+            <div class="col-sm-6"><div class="text-muted small">Date</div><div class="fw-semibold">@r.CreatedAt.ToString("d MMM yyyy HH:mm")</div></div>
+            <div class="col-sm-6"><div class="text-muted small">About the ad</div><div class="fw-semibold">@(string.IsNullOrEmpty(r.AdTitle) ? "-" : r.AdTitle)</div></div>
+            <div class="col-sm-6">
+                <div class="text-muted small">Times @r.BlockedName has been blocked</div>
+                <div class="fw-semibold">@r.TimesBlocked @(r.TimesBlocked == 1 ? "person" : "different people")</div>
+            </div>
+            @if (!string.IsNullOrEmpty(r.Note))
+            {
+                <div class="col-12"><div class="text-muted small">Note from @r.BlockerName</div><div>@r.Note</div></div>
+            }
+        </div>
+
+        <div class="d-flex flex-wrap gap-2 mt-3">
+            @if (!string.IsNullOrEmpty(r.AdId))
+            {
+                <a asp-controller="Buyers" asp-action="Details" asp-route-id="@r.AdId" target="_blank"
+                   class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                    <i class="bi bi-box-arrow-up-right me-1"></i> Open ad
+                </a>
+            }
+            <a asp-controller="Admin" asp-action="EditUser" asp-route-uid="@r.BlockedId"
+               class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                <i class="bi bi-person me-1"></i> View @r.BlockedName
+            </a>
+        </div>
+    </div>
+
+    <div class="report-card mb-3">
+        <div class="d-flex flex-wrap align-items-center gap-2">
+            <span class="fw-semibold me-2">Set status:</span>
+            @foreach (var s in new[] { "New", "Investigating", "Closed" })
+            {
+                <form asp-action="SetStatus" asp-route-id="@r.Id" method="post" class="m-0">
+                    <input type="hidden" name="status" value="@s" />
+                    <button type="submit" class="btn btn-sm rounded-pill px-3 @(r.Status == s ? "btn-dark" : "btn-outline-dark")">@s</button>
+                </form>
+            }
+        </div>
+    </div>
+
+    <div class="report-card">
+        <h5 class="fw-bold mb-1">Conversation</h5>
+        <p class="text-muted small">Last 100 messages. Only open this to investigate a report, and do not share it.</p>
+
+        <div class="transcript">
+            @if (Model.Messages.Count == 0)
+            {
+                <div class="text-muted">No messages found.</div>
+            }
+            @foreach (var m in Model.Messages)
+            {
+                var fromBlocker = m.SenderId == r.BlockerId;
+                <div class="bubble @(fromBlocker ? "blocker" : "blocked")">
+                    <div class="who">@(fromBlocker ? r.BlockerName : r.BlockedName) • @m.SentAt.ToString("d MMM HH:mm")</div>
+                    <div class="msg">@m.Text</div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

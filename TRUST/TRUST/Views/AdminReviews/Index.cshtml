@@ -1,0 +1,157 @@
+@model List<TRUST.Models.AdminReviewRow>
+@{
+    ViewData["Title"] = "Admin - Reviews";
+
+    string Stars(int n) => new string('★', n) + new string('☆', 5 - n);
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .report-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .status-pill {
+        font-size: .75rem;
+        font-weight: 600;
+        padding: 3px 12px;
+        border-radius: 999px;
+        white-space: nowrap;
+    }
+
+    .rs-Visible {
+        background: #dcfce7;
+        color: #166534;
+    }
+
+    .rs-Hidden {
+        background: #e2e8f0;
+        color: #334155;
+    }
+
+    .rs-Reported {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+
+    .rs-New {
+        background: #dbeafe;
+        color: #1e40af;
+    }
+</style>
+
+<div class="container py-4">
+
+    <h2 class="fw-bold mb-3"><i class="bi bi-shield-lock me-2"></i> Admin</h2>
+
+    <ul class="nav nav-pills mb-4">
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Admin" asp-action="Index">
+                Reported ads @await Component.InvokeAsync("AdminCount", new { kind = "reports" })
+            </a>
+        </li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Verifications">Verifications</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Users">Users</a></li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="AdminBlocks" asp-action="Index">
+                Block reports @await Component.InvokeAsync("AdminCount", new { kind = "blocks" })
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" asp-controller="AdminReviews" asp-action="Index">
+                Reviews @await Component.InvokeAsync("AdminCount", new { kind = "reviews" })
+            </a>
+        </li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminComments" asp-action="Index">Comments @await Component.InvokeAsync("AdminCount", new { kind = "comments" })</a></li>
+    </ul>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <p class="text-muted">
+        Reviews are anonymous to the public. Only you can see who wrote them. Reported reviews are listed first.
+        Hide reviews that are abusive, fake or break the rules.
+    </p>
+
+    @if (Model.Count == 0)
+    {
+        <div class="text-center py-5 report-card">
+            <i class="bi bi-chat-square-text" style="font-size:3rem; color:#94a3b8;"></i>
+            <h5 class="fw-bold mt-3">No reviews yet</h5>
+        </div>
+    }
+    else
+    {
+        <div class="d-flex flex-column gap-3">
+            @foreach (var r in Model)
+            {
+                <div class="report-card">
+                    <div class="d-flex justify-content-between align-items-start gap-2 flex-wrap">
+                        <div>
+                            <div style="color:#f59e0b; letter-spacing:2px;">@Stars(r.Rating)</div>
+                            <div class="fw-semibold">@r.ReviewerName <span class="text-muted fw-normal">(@r.ReviewerRole)</span> reviewed @r.RevieweeName</div>
+                            <div class="text-muted small">
+                                @r.CreatedAt.ToString("d MMM yyyy HH:mm")
+                                @if (!string.IsNullOrEmpty(r.AdTitle))
+                                {
+                                    <text> • about "@r.AdTitle"</text>
+                                }
+                            </div>
+                        </div>
+                        <div class="d-flex gap-2">
+                            @if (r.IsNew)
+                            {
+                                <span class="status-pill rs-New">New</span>
+                            }
+                            @if (r.Reported)
+                            {
+                                <span class="status-pill rs-Reported">Reported</span>
+                            }
+                            <span class="status-pill rs-@r.Status">@r.Status</span>
+                        </div>
+                    </div>
+
+                    @if (!string.IsNullOrWhiteSpace(r.Comment))
+                    {
+                        <p class="mt-2 mb-0" style="white-space: pre-wrap; overflow-wrap: anywhere;">@r.Comment</p>
+                    }
+
+                    <div class="d-flex flex-wrap gap-2 mt-3">
+                        <a asp-controller="Reviews" asp-action="ForUser" asp-route-id="@r.RevieweeId" target="_blank"
+                           class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                            <i class="bi bi-box-arrow-up-right me-1"></i> Public page
+                        </a>
+
+                        @if (r.Status == "Visible")
+                        {
+                            <form asp-action="SetStatus" asp-route-id="@r.Id" method="post" class="m-0"
+                                  onsubmit="return confirm('Hide this review?');">
+                                <input type="hidden" name="status" value="Hidden" />
+                                <button type="submit" class="btn btn-danger btn-sm rounded-pill px-3">
+                                    <i class="bi bi-eye-slash me-1"></i> Hide
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <form asp-action="SetStatus" asp-route-id="@r.Id" method="post" class="m-0">
+                                <input type="hidden" name="status" value="Visible" />
+                                <button type="submit" class="btn btn-success btn-sm rounded-pill px-3">
+                                    <i class="bi bi-eye me-1"></i> Show again
+                                </button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

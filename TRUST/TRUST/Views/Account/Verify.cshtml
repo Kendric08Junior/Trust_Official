@@ -1,0 +1,85 @@
+@{
+    ViewData["Title"] = "Verification";
+
+    string status = ViewBag.Status as string ?? "Pending";
+    string reason = ViewBag.Reason as string ?? "";
+    string idType = ViewBag.IdType as string ?? "";
+    bool idRequired = idType == "SA_ID" || idType == "Passport";
+}
+
+<div class="container py-4" style="max-width: 720px;">
+
+    <a asp-action="Account" class="text-decoration-none mb-3 d-inline-block">
+        <i class="bi bi-arrow-left"></i> Back to account
+    </a>
+
+    <div class="card border-0 shadow-sm p-4" style="border-radius: 20px;">
+
+        <h3 class="fw-bold mb-3"><i class="bi bi-patch-check me-2"></i> Verification</h3>
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">@TempData["Success"]</div>
+        }
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-danger py-2">
+                <div asp-validation-summary="All"></div>
+            </div>
+        }
+
+        @if (status == "Rejected")
+        {
+            <div class="alert alert-danger">
+                <strong>Your last submission was not approved.</strong>
+                @if (!string.IsNullOrWhiteSpace(reason))
+                {
+                    <div class="mt-1">Reason: @reason</div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="alert alert-info">
+                <strong>Waiting for review.</strong>
+                You'll get the Verified badge as soon as an admin approves your photos. You can send new photos below if
+                you want to replace what you submitted.
+            </div>
+        }
+
+        <p class="text-muted">
+            Verified people get a badge on their ads and a higher trust score, so buyers and sellers feel safer dealing with them.
+        </p>
+
+        <form asp-action="Verify" method="post" enctype="multipart/form-data">
+
+            <div class="mb-3">
+                <label class="form-label fw-semibold">
+                    @(idRequired ? "Selfie holding your ID or passport" : "Selfie of your face")
+                </label>
+                <input type="file" name="selfie" accept="image/png,image/jpeg" class="form-control" required />
+                <small class="text-muted">
+                    @(idRequired
+                        ? "Show your face and the document clearly, in good light."
+                        : "Show your face clearly, in good light, with nothing covering it.")
+                </small>
+            </div>
+
+            @if (idRequired)
+            {
+                <div class="mb-3">
+                    <label class="form-label fw-semibold">Photo of your ID or passport</label>
+                    <input type="file" name="idDocument" accept="image/png,image/jpeg" class="form-control" required />
+                    <small class="text-muted">The front of your ID card, or the photo page of your passport.</small>
+                </div>
+            }
+
+            <div class="small text-muted mb-3">
+                <i class="bi bi-lock me-1"></i>
+                Only admins can see these photos. They are deleted once you're approved.
+            </div>
+
+            <button type="submit" class="btn btn-primary rounded-pill px-4">Submit for review</button>
+        </form>
+    </div>
+</div>

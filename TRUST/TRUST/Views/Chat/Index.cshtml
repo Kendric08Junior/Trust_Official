@@ -1,0 +1,614 @@
+@model TRUST.Models.ChatIndexViewModel
+@{
+    ViewData["Title"] = "Chats";
+    var chatBlocked = Model.IBlockedThem || Model.TheyBlockedMe;
+}
+
+@functions {
+    static string Initial(string? name) =>
+        string.IsNullOrWhiteSpace(name) ? "?" : char.ToUpper(name.Trim()[0]).ToString();
+
+    // true when the person has really chosen a profile picture (not the default one)
+    static bool HasPhoto(string? url) =>
+        !string.IsNullOrWhiteSpace(url) && !url.Contains("user.png", StringComparison.OrdinalIgnoreCase);
+}
+
+<style>
+    .chat-wrapper {
+        height: 78vh;
+        background: #0b141a;
+        border-radius: 16px;
+        overflow: hidden;
+        display: flex;
+        color: white;
+        box-shadow: 0 10px 30px rgba(0,0,0,.4);
+    }
+
+    /* ---------- avatar (letter underneath, photo on top) ---------- */
+    .chat-avatar {
+        position: relative;
+        overflow: hidden;
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #3a4f5b, #1f2c34);
+        color: #e9edef;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+        .chat-avatar img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+    /* ---------- sidebar ---------- */
+    .chat-sidebar {
+        width: 320px;
+        background: #111b21;
+        border-right: 1px solid #222;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .chat-sidebar-title {
+        padding: 16px;
+        font-weight: 700;
+        border-bottom: 1px solid #222;
+    }
+
+    .chat-users {
+        flex: 1;
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: #2a3942 transparent;
+    }
+
+    .chat-user {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 16px;
+        color: inherit;
+        text-decoration: none;
+        border-bottom: 1px solid #1a262d;
+    }
+
+        .chat-user:hover {
+            background: #202c33;
+            color: inherit;
+        }
+
+        .chat-user.active {
+            background: #2a3942;
+            box-shadow: inset 3px 0 0 #25d366;
+        }
+
+    .chat-user-body {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .chat-user .sub {
+        font-size: .8rem;
+        color: #8696a0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    /* UNREAD chats: bold + brighter */
+    .chat-user.unread .name,
+    .chat-user.unread .last {
+        font-weight: 700;
+        color: #e9edef;
+    }
+
+    .unread-pill {
+        background: #25d366;
+        color: #08140d;
+        font-size: .7rem;
+        font-weight: 700;
+        min-width: 20px;
+        height: 20px;
+        padding: 0 6px;
+        border-radius: 999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+    }
+
+    /* ---------- main panel ---------- */
+    .chat-main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .chat-header {
+        background: #202c33;
+        padding: 10px 16px;
+    }
+
+    .chat-feed {
+        flex: 1;
+        padding: 20px 26px;
+        overflow-y: auto;
+        background: #0b141a;
+        display: flex;
+        flex-direction: column;
+        scrollbar-width: thin;
+        scrollbar-color: #2a3942 transparent;
+    }
+
+    /* ---------- message bubbles ---------- */
+    .message {
+        align-self: flex-start;
+        max-width: min(70%, 520px);
+        padding: 7px 10px 5px 12px;
+        margin-bottom: 3px;
+        border-radius: 14px;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        gap: 0 12px;
+        font-size: .95rem;
+        line-height: 1.35;
+        box-shadow: 0 1px 1px rgba(0,0,0,.25);
+    }
+
+        .message .text {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            min-width: 0;
+        }
+
+        .message .time {
+            margin-left: auto;
+            font-size: .68rem;
+            line-height: 1.7;
+            opacity: .6;
+            white-space: nowrap;
+        }
+
+        .message.sent {
+            align-self: flex-end;
+            background: #005c4b;
+            border-bottom-right-radius: 4px;
+        }
+
+        .message.received {
+            background: #202c33;
+            border-bottom-left-radius: 4px;
+        }
+
+            /* a bit more breathing room when the sender changes */
+            .message.sent + .message.received,
+            .message.received + .message.sent,
+            .call-log + .message,
+            .message + .call-log {
+                margin-top: 10px;
+            }
+
+    .scam-warning {
+        flex: 1 0 100%;
+        background: #7f1d1d;
+        color: #fecaca;
+        font-size: .78rem;
+        border-radius: 8px;
+        padding: 6px 10px;
+        margin-top: 6px;
+    }
+
+    /* ---------- call log pills ---------- */
+    .call-log {
+        display: flex;
+        justify-content: center;
+        margin: 6px 0;
+    }
+
+        .call-log .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: #182229;
+            color: #8696a0;
+            font-size: .78rem;
+            padding: 5px 14px;
+            border-radius: 999px;
+            box-shadow: 0 1px 1px rgba(0,0,0,.25);
+        }
+
+        .call-log .time {
+            font-size: .68rem;
+            opacity: .6;
+        }
+
+        .call-log.missed .pill {
+            color: #f4a1a1;
+        }
+
+        /* new messages fade in */
+        .message.new, .call-log.new {
+            animation: msgIn .18s ease-out;
+        }
+
+    @@keyframes msgIn {
+        from {
+            opacity: 0;
+            transform: translateY(6px);
+        }
+
+        to {
+            opacity: 1;
+            transform: none;
+        }
+    }
+
+    /* ---------- input bar ---------- */
+    .chat-input {
+        background: #202c33;
+        padding: 12px;
+        display: flex;
+        gap: 10px;
+    }
+
+        .chat-input input {
+            flex: 1;
+            padding: 10px 16px;
+            border-radius: 20px;
+            border: none;
+            background: #2a3942;
+            color: white;
+            outline: none;
+        }
+
+            .chat-input input::placeholder {
+                color: #8696a0;
+            }
+
+    .send-btn {
+        background: #25d366;
+        border: none;
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        font-weight: bold;
+        transition: transform .1s;
+    }
+
+        .send-btn:hover {
+            transform: scale(1.08);
+        }
+
+    .block-menu {
+        position: relative;
+    }
+
+        .block-menu summary {
+            list-style: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+            .block-menu summary::-webkit-details-marker {
+                display: none;
+            }
+
+    .block-form {
+        position: absolute;
+        right: 0;
+        top: 50px;
+        z-index: 30;
+        width: 290px;
+        background: #202c33;
+        border: 1px solid #2a3942;
+        border-radius: 12px;
+        padding: 14px;
+        font-size: .85rem;
+        box-shadow: 0 10px 30px rgba(0,0,0,.5);
+    }
+
+        .block-form label {
+            display: block;
+            margin-bottom: 4px;
+            cursor: pointer;
+        }
+
+        .block-form .star-input {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-end;
+            font-size: 1.7rem;
+            line-height: 1;
+            margin: 6px 0;
+        }
+
+            .block-form .star-input input {
+                display: none;
+            }
+
+            .block-form .star-input label {
+                display: inline-block;
+                margin: 0 2px 0 0;
+                cursor: pointer;
+                color: #3b4a54;
+            }
+
+                .block-form .star-input input:checked ~ label,
+                .block-form .star-input label:hover,
+                .block-form .star-input label:hover ~ label {
+                    color: #ffd279;
+                }
+
+    .block-banner {
+        background: #3b1f1f;
+        color: #f4a1a1;
+        font-size: .8rem;
+        padding: 6px 16px;
+    }
+
+    .chat-input input:disabled,
+    .send-btn:disabled {
+        opacity: .5;
+        cursor: not-allowed;
+    }
+
+    .chat-empty {
+        margin: auto;
+        text-align: center;
+        color: #8696a0;
+    }
+
+    .safety-strip {
+        background: #1f2c34;
+        color: #ffd279;
+        font-size: .78rem;
+        padding: 6px 16px;
+    }
+
+    @@media (max-width: 768px) {
+        .chat-sidebar {
+            width: 100%;
+            display: @(Model.SelectedId == null ? "flex" : "none");
+        }
+
+        .chat-main {
+            display: @(Model.SelectedId == null ? "none" : "flex");
+        }
+
+        .message {
+            max-width: 85%;
+        }
+
+        .chat-feed {
+            padding: 16px 12px;
+        }
+    }
+</style>
+
+<div class="container py-4">
+    <div class="chat-wrapper" id="chatApp"
+         data-me="@Model.CurrentUserId"
+         data-conv="@Model.SelectedId">
+
+        <!-- LEFT: conversations -->
+        <div class="chat-sidebar">
+            <div class="chat-sidebar-title">Chats</div>
+            <div class="chat-users">
+                @if (Model.Conversations.Count == 0)
+                {
+                    <div class="p-4 text-center" style="color:#8696a0;">
+                        No chats yet. Open an ad and tap <strong>Chat with seller</strong> to start one.
+                    </div>
+                }
+
+                @foreach (var conv in Model.Conversations)
+                {
+                    <a class="chat-user @(conv.Id == Model.SelectedId ? "active" : "") @(conv.Unread > 0 ? "unread" : "")"
+                       data-conv="@conv.Id"
+                       asp-action="Index" asp-route-c="@conv.Id">
+                        <div class="chat-avatar">
+                            @Initial(conv.OtherName)
+                            @if (HasPhoto(conv.OtherPhoto))
+                            {
+                                <img src="@conv.OtherPhoto" alt="" />
+                            }
+                        </div>
+                        <div class="chat-user-body">
+                            <div class="d-flex justify-content-between align-items-center gap-2">
+                                <div class="fw-semibold name">@conv.OtherName</div>
+                                <span class="unread-pill @(conv.Unread > 0 ? "" : "d-none")">@conv.Unread</span>
+                            </div>
+                            <div class="sub">@conv.AdTitle</div>
+                            <div class="sub last">@(string.IsNullOrEmpty(conv.LastMessage) ? "No messages yet" : conv.LastMessage)</div>
+                        </div>
+                    </a>
+                }
+            </div>
+        </div>
+
+        <!-- RIGHT: messages -->
+        <div class="chat-main">
+            @if (Model.SelectedId == null)
+            {
+                <div class="chat-empty">
+                    <i class="bi bi-chat-dots" style="font-size:3rem;"></i>
+                    <p class="mt-2">Select a chat to start messaging</p>
+                </div>
+            }
+            else
+            {
+                <div class="chat-header d-flex justify-content-between align-items-center">
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="chat-avatar">
+                            @Initial(Model.SelectedName)
+                            @if (HasPhoto(Model.SelectedPhoto))
+                            {
+                                <img src="@Model.SelectedPhoto" alt="" />
+                            }
+                        </div>
+                        <div>
+                            <div class="fw-bold">
+                                @Model.SelectedName
+                                <a class="small fw-normal text-decoration-none ms-1" style="color:#ffd279;"
+                                   asp-controller="Reviews" asp-action="ForUser" asp-route-id="@Model.SelectedOtherId">
+                                    @if (Model.SelectedRatingCount > 0)
+                                    {
+                                        <text>★ @Model.SelectedRatingAvg.ToString("0.0") (@Model.SelectedRatingCount)</text>
+                                    }
+                                    else
+                                    {
+                                        <text>No reviews yet</text>
+                                    }
+                                </a>
+                            </div>
+                            <a class="small text-decoration-none" style="color:#53bdeb;"
+                               asp-controller="Buyers" asp-action="Details" asp-route-id="@Model.SelectedAdId">
+                                About: @Model.SelectedAdTitle
+                            </a>
+                        </div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <details class="block-menu">
+                            <summary class="call-btn" title="@(Model.IReviewed ? "You rated this person" : "Rate this person")">
+                                <i class="bi @(Model.IReviewed ? "bi-star-fill" : "bi-star")" style="color:#ffd279;"></i>
+                            </summary>
+                            @if (Model.IReviewed)
+                            {
+                                <div class="block-form">
+                                    <div class="fw-bold mb-1">Thanks for your review</div>
+                                    <div style="color:#8696a0;">You already rated @Model.SelectedName for this chat.</div>
+                                </div>
+                            }
+                            else
+                            {
+                                <form asp-controller="Reviews" asp-action="Create" method="post" class="block-form">
+                                    <input type="hidden" name="convId" value="@Model.SelectedId" />
+                                    <div class="fw-bold mb-1">Rate @Model.SelectedName</div>
+                                    <div class="mb-1" style="color:#8696a0;">Your review is anonymous. They will not see your name.</div>
+                                    <div class="star-input">
+                                        @for (var i = 5; i >= 1; i--)
+                                        {
+                                            <input type="radio" name="rating" id="star@(i)" value="@i" required />
+                                            <label for="star@(i)" title="@i stars">★</label>
+                                        }
+                                    </div>
+                                    <textarea name="comment" maxlength="500" rows="3" class="form-control form-control-sm"
+                                              placeholder="How was it working with them? (optional)"></textarea>
+                                    <button type="submit" class="btn btn-warning btn-sm w-100 mt-2">Post review</button>
+                                </form>
+                            }
+                        </details>
+                        @if (Model.IBlockedThem)
+                        {
+                            <form asp-action="Unblock" asp-route-convId="@Model.SelectedId" method="post" class="m-0"
+                                  onsubmit="return confirm('Unblock this person?');">
+                                <button type="submit" class="call-btn" title="Unblock">
+                                    <i class="bi bi-unlock-fill"></i>
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            <details class="block-menu">
+                                <summary class="call-btn" title="Block and report"><i class="bi bi-slash-circle"></i></summary>
+                                <form asp-action="Block" asp-route-convId="@Model.SelectedId" method="post" class="block-form">
+                                    <div class="fw-bold mb-1">Block and report @Model.SelectedName</div>
+                                    <div class="mb-2" style="color:#8696a0;">Neither of you will be able to message or call. Our team will review this chat.</div>
+                                    <label><input type="radio" name="reason" value="Scam or asking for money" required /> Scam or asking for money</label>
+                                    <label><input type="radio" name="reason" value="Rude or abusive" /> Rude or abusive</label>
+                                    <label><input type="radio" name="reason" value="Fake ad" /> Fake ad</label>
+                                    <label><input type="radio" name="reason" value="Other" /> Other</label>
+                                    <textarea name="note" maxlength="300" rows="2" class="form-control form-control-sm mt-2"
+                                              placeholder="Anything we should know? (optional)"></textarea>
+                                    <button type="submit" class="btn btn-danger btn-sm w-100 mt-2">Block and report</button>
+                                </form>
+                            </details>
+                        }
+                        <button type="button" class="call-btn" title="Voice call"
+                                data-call="audio" data-conv="@Model.SelectedId" data-name="@Model.SelectedName">
+                            <i class="bi bi-telephone-fill"></i>
+                        </button>
+                        <button type="button" class="call-btn" title="Video call"
+                                data-call="video" data-conv="@Model.SelectedId" data-name="@Model.SelectedName">
+                            <i class="bi bi-camera-video-fill"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="safety-strip">
+                    <i class="bi bi-shield-exclamation"></i>
+                    Never pay a deposit or share OTPs. Meet in a public place and check the item first.
+                </div>
+
+                @if (Model.IBlockedThem)
+                {
+                    <div class="block-banner">
+                        <i class="bi bi-slash-circle me-1"></i>You blocked @Model.SelectedName. Neither of you can send messages here. Tap the unlock button at the top to undo it.
+                    </div>
+                }
+                else if (Model.TheyBlockedMe)
+                {
+                    <div class="block-banner">
+                        <i class="bi bi-slash-circle me-1"></i>You can't reply to this chat.
+                    </div>
+                }
+
+                @if (TempData["ReviewMsg"] != null)
+                {
+                    <div class="block-banner" style="background:#1f3b2c; color:#a7f3c0;">@TempData["ReviewMsg"]</div>
+                }
+
+                <div class="chat-feed" id="chatFeed">
+                    @foreach (var m in Model.Messages)
+                    {
+                        var mine = m.SenderId == Model.CurrentUserId;
+                        var isCall = m.Text.StartsWith("📞", StringComparison.Ordinal)
+                                  || m.Text.StartsWith("📹", StringComparison.Ordinal);
+
+                        if (isCall)
+                        {
+                            <div class="call-log @(m.Text.Contains("Missed", StringComparison.Ordinal) ? "missed" : "")">
+                                <span class="pill"><span class="txt">@m.Text</span><span class="time" data-t="@m.SentAt.ToString("o")"></span></span>
+                            </div>
+                        }
+                        else
+                        {
+                            <div class="message @(mine ? "sent" : "received")">
+                                <span class="text">@m.Text</span>
+                                <span class="time" data-t="@m.SentAt.ToString("o")"></span>
+                                @if (m.Flagged && !mine)
+                                {
+                                    <div class="scam-warning">⚠ This message looks like a common scam pattern. Don't pay or share details.</div>
+                                }
+                            </div>
+                        }
+                    }
+                </div>
+
+                <div class="chat-input">
+                    <input type="text" id="messageBox" placeholder="@(chatBlocked ? "You can't reply to this chat." : "Type a message...")" maxlength="1000" autocomplete="off" disabled="@chatBlocked" />
+                    <button class="send-btn" id="sendBtn" type="button" disabled="@chatBlocked">➤</button>
+                </div>
+            }
+        </div>
+    </div>
+</div>
+
+
+@section Scripts {
+    <script src="~/js/avatar-fallback.js" asp-append-version="true"></script>
+    <script src="~/js/chat-page.js" asp-append-version="true"></script>
+}

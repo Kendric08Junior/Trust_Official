@@ -1,0 +1,107 @@
+@model List<TRUST.Models.Ads>
+@{
+    ViewData["Title"] = "Saved Items";
+}
+
+@Html.AntiForgeryToken()
+
+<div class="container py-5">
+
+    <h2 class="fw-bold mb-4">Saved Items</h2>
+
+    <div id="emptyState" class="text-center py-5" style="@(Model.Count == 0 ? "" : "display:none;")">
+        <i class="bi bi-bookmark" style="font-size:3rem; color:#94a3b8;"></i>
+        <h5 class="fw-bold mt-3">Nothing saved yet</h5>
+        <p class="text-muted">Tap the bookmark on a Flash video to keep it here.</p>
+        <a asp-controller="Buyers" asp-action="Flash" class="btn btn-primary rounded-pill px-4">Watch Flash</a>
+    </div>
+
+    <div class="row g-4" id="savedGrid">
+        @foreach (var ad in Model)
+        {
+            var image = ad.ImageUrls.FirstOrDefault();
+
+            <div class="col-md-6 col-lg-4 saved-item" data-id="@ad.Id">
+                <div class="card h-100 shadow-sm border-0" style="border-radius:20px; overflow:hidden;">
+
+                    <a asp-controller="Buyers" asp-action="Details" asp-route-id="@ad.Id" class="text-decoration-none text-reset">
+                        @if (!string.IsNullOrEmpty(image))
+                        {
+                            <img src="@image" alt="@ad.Title" class="card-img-top" style="height:200px; object-fit:cover;" />
+                        }
+                        else
+                        {
+                            <div class="d-flex align-items-center justify-content-center bg-light" style="height:200px;">
+                                <i class="bi bi-image" style="font-size:2.5rem; color:#cbd5e1;"></i>
+                            </div>
+                        }
+
+                        <div class="card-body pb-2">
+                            <h5 class="fw-bold mb-1">@ad.Title</h5>
+                            <p class="text-muted mb-1">@ad.SellerName • @ad.Location</p>
+                            <p class="fw-semibold text-primary mb-2">
+                                @($"R{ad.Price:N0}")
+                                @if (ad.Status == "Sold")
+                                {
+                                    <span class="badge bg-secondary ms-2">Sold</span>
+                                }
+                            </p>
+                        </div>
+                    </a>
+
+                    <div class="px-3 pb-3">
+                        <button type="button" class="btn btn-outline-danger btn-sm w-100 remove-btn">
+                            <i class="bi bi-trash me-1"></i> Remove
+                        </button>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        const tokenInput = document.querySelector('input[name="__RequestVerificationToken"]');
+        const token = tokenInput instanceof HTMLInputElement ? tokenInput.value : "";
+
+        document.addEventListener("click", async e => {
+            const target = e.target;
+            if (!(target instanceof Element)) return;
+
+            const btn = target.closest(".remove-btn");
+            if (!(btn instanceof HTMLButtonElement)) return;
+
+            const card = btn.closest(".saved-item");
+            if (!(card instanceof HTMLElement)) return;
+
+            btn.disabled = true;
+
+            try {
+                const res = await fetch("/Engage/Save", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/x-www-form-urlencoded",
+                        "RequestVerificationToken": token
+                    },
+                    body: "adId=" + encodeURIComponent(card.dataset.id || "")
+                });
+
+                if (!res.ok) { btn.disabled = false; return; }
+
+                const data = await res.json();
+                if (data.saved === false) {
+                    card.remove();
+                    if (!document.querySelector(".saved-item")) {
+                        const empty = document.getElementById("emptyState");
+                        if (empty) empty.style.display = "";
+                    }
+                } else {
+                    btn.disabled = false;
+                }
+            } catch {
+                btn.disabled = false;
+            }
+        });
+    </script>
+}

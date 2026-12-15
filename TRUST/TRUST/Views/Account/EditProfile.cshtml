@@ -1,0 +1,94 @@
+@model TRUST.Models.EditProfileViewModel
+@{
+    ViewData["Title"] = "Edit Profile";
+    var photo = string.IsNullOrWhiteSpace(Model.ExistingProfileImageUrl) ? "/image/user.png" : Model.ExistingProfileImageUrl;
+}
+
+<style>
+    .profile-photo {
+        width: 110px;
+        height: 110px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #dbeafe;
+    }
+</style>
+
+<div class="container mt-5" style="max-width: 760px;">
+    <div class="card shadow-lg p-4 border-0" style="border-radius: 20px;">
+
+        <h3 class="fw-bold mb-4"><i class="bi bi-pencil-square me-2"></i> Edit Profile</h3>
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">@TempData["Success"]</div>
+        }
+
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-danger py-2" style="font-size:14px;">
+                <div asp-validation-summary="All"></div>
+            </div>
+        }
+
+        <form asp-action="EditProfile" method="post" enctype="multipart/form-data">
+
+            <div class="d-flex align-items-center gap-3 mb-4">
+                <img id="photoPreview" src="@photo" alt="Profile photo" class="profile-photo" />
+                <div class="flex-grow-1">
+                    <label class="form-label">Profile picture</label>
+                    <input asp-for="ProfilePicture" type="file" accept="image/png,image/jpeg" class="form-control" id="photoInput" />
+                    <small class="text-muted">JPG or PNG, up to 5MB. Leave empty to keep your current photo.</small>
+                </div>
+            </div>
+
+            <div class="row g-3">
+
+                <div class="col-md-6">
+                    <label class="form-label">First name</label>
+                    <input asp-for="FirstName" class="form-control" />
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Last name</label>
+                    <input asp-for="LastName" class="form-control" />
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Email</label>
+                    <input value="@Model.Email" class="form-control" disabled />
+                    <small class="text-muted">Your email can't be changed here.</small>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label">Phone</label>
+                    <input asp-for="PhoneNumber" class="form-control" placeholder="0821234567" />
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label">Bio</label>
+                    <textarea asp-for="Bio" class="form-control" rows="3" maxlength="300"
+                              placeholder="Tell buyers and sellers a little about yourself"></textarea>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label">Location</label>
+                    <input asp-for="Location" class="form-control" placeholder="e.g. Sandton, Johannesburg" />
+                </div>
+
+            </div>
+
+            <div class="d-flex gap-2 mt-4">
+                <button type="submit" class="btn btn-primary px-4">
+                    <i class="bi bi-floppy me-1"></i> Save changes
+                </button>
+                <a asp-action="Account" class="btn btn-outline-secondary">Back to account</a>
+            </div>
+
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/editprofile.js" asp-append-version="true"></script>
+}

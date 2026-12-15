@@ -1,0 +1,126 @@
+<link rel="stylesheet" href="~/css/safety.css" asp-append-version="true" />
+@{
+    ViewData["Title"] = "I've been scammed";
+}
+
+<div class="mx-auto" style="max-width: 820px;">
+
+    <div class="py-3">
+        <h1 class="fw-bold display-6">I think I've been scammed</h1>
+        <p class="text-muted">
+            It happens to smart, careful people. What you do in the first hours matters, so start at step 1.
+            You are not stupid, and you are not alone.
+        </p>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">1</div>
+        <div>
+            <h5 class="fw-bold">Stop. Don't send any more money.</h5>
+            <p class="mb-0">
+                Stop replying to them. Be extra careful if someone offers to "recover" your money for a fee,
+                or contacts you out of the blue about your case. That is often a second scam.
+            </p>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">2</div>
+        <div>
+            <h5 class="fw-bold">Phone your bank straight away</h5>
+            <p class="mb-2">
+                Use the number on the back of your card or in your official banking app. Don't use a number
+                from a message. Tell them you've been scammed and ask whether they can stop or recall the payment.
+            </p>
+            <p class="mb-0 text-muted small">
+                Speed matters. Banks can't always get money back, but the sooner you call, the better your chances.
+            </p>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">3</div>
+        <div>
+            <h5 class="fw-bold">Did you share a PIN, OTP, password or card details?</h5>
+            <ul class="mb-0">
+                <li>Tell your bank right away so they can block your card and secure your profile.</li>
+                <li>Change the passwords for your banking, email and social media.</li>
+                <li>Turn on two-step verification on WhatsApp and your email.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">4</div>
+        <div>
+            <h5 class="fw-bold">Did you send a copy of your ID?</h5>
+            <p class="mb-0">
+                Ask your bank what extra protection they can add, and keep an eye out for accounts or loans
+                you didn't open. You can also look into protective registration with the Southern African Fraud
+                Prevention Service (check their official website for how it works).
+            </p>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">5</div>
+        <div>
+            <h5 class="fw-bold">Keep your evidence</h5>
+            <p class="mb-0">
+                Screenshot the chat, the ad, the profile and any links. Write down phone numbers, names, bank
+                account details, dates and amounts. Don't delete anything, even if it's embarrassing.
+            </p>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">6</div>
+        <div>
+            <h5 class="fw-bold">Report it to the police</h5>
+            <p class="mb-0">
+                Open a case at your nearest police station (SAPS) and keep the case number. Your bank may ask for it.
+            </p>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">7</div>
+        <div>
+            <h5 class="fw-bold">Report the ad, profile or website</h5>
+            <ul class="mb-0">
+                <li>On Facebook, Instagram or WhatsApp, report the profile or ad inside the app. Meta also has a
+                    <a href="https://www.meta.com/safety/scam-protection-center/" target="_blank" rel="noopener noreferrer">Scam Protection Center</a>.</li>
+                <li>On a marketplace or classifieds site, use its "report" button.</li>
+                <li>A fake website? See the website reporting options on the
+                    <a asp-controller="Safety" asp-action="Resources">Get help</a> page.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">8</div>
+        <div>
+            <h5 class="fw-bold">Warn others, carefully</h5>
+            <p class="mb-0">
+                Sharing what happened helps people stay safe. Stick to facts and evidence, and be careful about
+                naming a specific person or business without proof, because wrongly accusing someone can get you
+                into legal trouble. Scam-warning groups often ask members for evidence for this reason.
+            </p>
+        </div>
+    </div>
+
+    <div class="step-card">
+        <div class="step-num">9</div>
+        <div>
+            <h5 class="fw-bold">Look after yourself</h5>
+            <p class="mb-0">
+                Feeling angry, ashamed or worried is normal. Talk to someone you trust. Being scammed is the
+                scammer's crime, not your fault.
+            </p>
+        </div>
+    </div>
+
+    <div class="text-center mt-4">
+        <a asp-controller="Safety" asp-action="Resources" class="btn btn-primary rounded-pill px-4">Find places to get help</a>
+    </div>
+</div>

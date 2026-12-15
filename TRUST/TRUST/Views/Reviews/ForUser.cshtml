@@ -1,0 +1,72 @@
+@model TRUST.Models.ReviewsPageViewModel
+@{
+    ViewData["Title"] = "Reviews for " + Model.Name;
+
+    string Stars(int n) => new string('★', n) + new string('☆', 5 - n);
+}
+
+<style>
+    body { background: #f4f6f9; }
+    .rv-card { background: #fff; border-radius: 20px; padding: 22px; box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+    .rv-stars { color: #f59e0b; letter-spacing: 2px; }
+    .rv-big { font-size: 2.6rem; font-weight: 800; line-height: 1; }
+</style>
+
+<div class="container py-4" style="max-width: 760px;">
+
+    @if (TempData["ReviewMsg"] != null)
+    {
+        <div class="alert alert-success">@TempData["ReviewMsg"]</div>
+    }
+
+    <div class="rv-card mb-3">
+        <h3 class="fw-bold mb-3">Reviews for @Model.Name</h3>
+
+        @if (Model.Count == 0)
+        {
+            <p class="text-muted mb-0">No reviews yet.</p>
+        }
+        else
+        {
+            <div class="d-flex align-items-center gap-3">
+                <div class="rv-big">@Model.Avg.ToString("0.0")</div>
+                <div>
+                    <div class="rv-stars fs-5">@Stars((int)Math.Round(Model.Avg))</div>
+                    <div class="text-muted small">@Model.Count @(Model.Count == 1 ? "review" : "reviews")</div>
+                </div>
+            </div>
+        }
+
+        <div class="text-muted small mt-3">
+            <i class="bi bi-incognito me-1"></i>
+            Reviews are anonymous and only come from people who chatted with @Model.Name on TRUST.
+        </div>
+    </div>
+
+    <div class="d-flex flex-column gap-3">
+        @foreach (var r in Model.Items)
+        {
+            <div class="rv-card">
+                <div class="d-flex justify-content-between align-items-center flex-wrap gap-1">
+                    <span class="rv-stars">@Stars(r.Rating)</span>
+                    <span class="text-muted small">From @r.FromRole • @r.When</span>
+                </div>
+
+                @if (!string.IsNullOrWhiteSpace(r.Comment))
+                {
+                    <p class="mt-2 mb-0" style="white-space: pre-wrap; overflow-wrap: anywhere;">@r.Comment</p>
+                }
+
+                @if (Model.IsMe)
+                {
+                    <form asp-action="Report" asp-route-id="@r.Id" method="post" class="mt-2 m-0"
+                          onsubmit="return confirm('Report this review to our team?');">
+                        <button type="submit" class="btn btn-link btn-sm p-0 text-muted">
+                            <i class="bi bi-flag me-1"></i>Report this review
+                        </button>
+                    </form>
+                }
+            </div>
+        }
+    </div>
+</div>

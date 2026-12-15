@@ -1,0 +1,1646 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kendr\\source\\repos\\TRUST\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\details.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\chat-scam.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\chat-scam.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\chat-page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\chat-page.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\chat-notify.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\chat-notify.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\call.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\call.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\avatar-fallback.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\avatar-fallback.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\application.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\application.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\ai-assistant.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\ai-assistant.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\account.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\flash.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\flash.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\admincommentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\admincommentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\engagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\engagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\admincomments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\admincomments\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\adminblocks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\adminblocks\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\admin\\verifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\admin\\verifications.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\buyers\\flash.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\buyers\\flash.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\adminreviews\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\adminreviews\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\reviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\buyerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\buyerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\buyers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\buyers\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\callcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\callcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\register.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\register.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\filters\\requireverifiedemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\filters\\requireverifiedemailattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\helpers\\salocations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\helpers\\salocations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\helpers\\idvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\helpers\\idvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\reviews\\foruser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\reviews\\foruser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\chat\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\adminblocks\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\adminblocks\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\trust.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\trust.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\adminviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\adminviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\accountviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\adminblockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\adminblockscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\chatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\supportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\supportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\sellerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\sellerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\securitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\securitycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\safetycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\safetycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\controllers\\aichatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\controllers\\aichatcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\shared\\_callui.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\shared\\_callui.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\sellers\\myads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\sellers\\myads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\sellers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\sellers\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\sellers\\addads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\sellers\\addads.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\safety\\resources.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\safety\\resources.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\safety\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\safety\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\safety\\beenscammed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\safety\\beenscammed.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\buyers\\explore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\buyers\\explore.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\verifyemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\verify.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\verify.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\support.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\support.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\saved.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\saved.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\purchases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\purchases.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\editprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\choose.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\choose.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\application.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\application.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\views\\account\\account.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\views\\account\\account.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\trustscoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\trustscoreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\scamlang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\scamlang.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\scamdetectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\scamdetectionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\scamanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\scamanalyzer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\firebaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\faceverificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\faceverificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\emailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\service\\aitrustengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\service\\aitrustengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\userlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\trustscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\trustscore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\supportticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\supportticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\safetycheckerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\safetycheckerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\purchasesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\purchasesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\flashviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\flashviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\exploreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\exploreviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\editprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\editprofileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\chatviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\chatviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\buyeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\buyeroption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\ads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\ads.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\models\\addetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\models\\addetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\js\\explore.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\js\\explore.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\kendr\\AppData\\Roaming\\Microsoft\\UserSecrets\\8cbb5820-fab6-4290-8e44-e20be6fdc47f\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|c:\\users\\kendr\\source\\repos\\trust\\trust\\wwwroot\\css\\call.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B4AED407-60C3-1CB1-54F4-6879C615EC29}|TRUST\\TRUST.csproj|solutionrelative:trust\\wwwroot\\css\\call.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "SupportTicket.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\SupportTicket.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\SupportTicket.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\SupportTicket.cs",
+              "RelativeToolTip": "TRUST\\Models\\SupportTicket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T08:26:53.634Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "UserLogin.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\UserLogin.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\UserLogin.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\UserLogin.cs",
+              "RelativeToolTip": "TRUST\\Models\\UserLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:47:23.33Z",
+              "IsPinned": true,
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "chat-scam.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\chat-scam.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\chat-scam.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\chat-scam.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\chat-scam.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-15T08:17:10.329Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "application.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\application.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\application.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\application.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\application.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-15T08:12:04.261Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "details.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\details.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\details.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\details.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\details.js",
+              "ViewState": "AgIAABYBAAAAAAAAAAAAAJcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-15T11:47:10.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "flash.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\flash.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\flash.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\flash.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\flash.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALwBAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-17T05:51:28.765Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReviewsController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\ReviewsController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\ReviewsController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\ReviewsController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\ReviewsController.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAwwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:10.926Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "account.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\account.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\account.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\account.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\account.js",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T04:56:17.037Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "avatar-fallback.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\avatar-fallback.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\avatar-fallback.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\avatar-fallback.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\avatar-fallback.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T06:55:22.551Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "call.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\call.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\call.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\call.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\call.js",
+              "ViewState": "AgIAAMcBAAAAAAAAAAAAAN8BAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-16T19:23:12.811Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "chat-notify.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\chat-notify.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\chat-notify.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\chat-notify.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\chat-notify.js",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAIYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-16T19:13:15.906Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "chat-page.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\chat-page.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\chat-page.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\chat-page.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\chat-page.js",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAAAF8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-16T19:13:51.258Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminCommentsController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AdminCommentsController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\AdminCommentsController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AdminCommentsController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\AdminCommentsController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAADwv4sAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T06:03:06.739Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IdValidator.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Helpers\\IdValidator.cs",
+              "RelativeDocumentMoniker": "TRUST\\Helpers\\IdValidator.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Helpers\\IdValidator.cs",
+              "RelativeToolTip": "TRUST\\Helpers\\IdValidator.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:59:18.904Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "SaLocations.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Helpers\\SaLocations.cs",
+              "RelativeDocumentMoniker": "TRUST\\Helpers\\SaLocations.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Helpers\\SaLocations.cs",
+              "RelativeToolTip": "TRUST\\Helpers\\SaLocations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:23:27.991Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ai-assistant.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\ai-assistant.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\ai-assistant.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\ai-assistant.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\ai-assistant.js",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAAAKIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-02T07:50:05.735Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "BuyersController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\BuyersController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\BuyersController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\BuyersController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\BuyersController.cs",
+              "ViewState": "AgIAAEIBAAAAAAAAAAAqwE8BAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T08:19:59.041Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EngageController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\EngageController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\EngageController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\EngageController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\EngageController.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAADwv1cBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T10:25:21.399Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminReviews\\Index.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\AdminReviews\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminReviews\\Index.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\AdminReviews\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAFEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T05:29:44.21Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminComments\\Index.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\AdminComments\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminComments\\Index.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\AdminComments\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-03T06:04:39.14Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T06:36:10.721Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADQAAAC6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:13:31.834Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Verifications.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\Verifications.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Admin\\Verifications.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\Verifications.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Admin\\Verifications.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAADwv0QAAAC6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:10:00.906Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminBlocks\\Index.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\AdminBlocks\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminBlocks\\Index.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\AdminBlocks\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAC6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:27.424Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAIEBAAAAAAAAAAAuwJkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:10:18.149Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Flash.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Buyers\\Flash.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Buyers\\Flash.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Buyers\\Flash.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Buyers\\Flash.cshtml",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAwwLMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T06:18:00.978Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "EditUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\EditUser.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Admin\\EditUser.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Admin\\EditUser.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Admin\\EditUser.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:14:13.104Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Buyers\\Details.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Buyers\\Details.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Buyers\\Details.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Buyers\\Details.cshtml",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAgwEABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:36.411Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "RequireVerifiedEmailAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Filters\\RequireVerifiedEmailAttribute.cs",
+              "RelativeDocumentMoniker": "TRUST\\Filters\\RequireVerifiedEmailAttribute.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Filters\\RequireVerifiedEmailAttribute.cs",
+              "RelativeToolTip": "TRUST\\Filters\\RequireVerifiedEmailAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:51:18.552Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\Register.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\Register.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\Register.cs",
+              "RelativeToolTip": "TRUST\\Models\\Register.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:18:23.813Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CallController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\CallController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\CallController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\CallController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\CallController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T19:20:56.836Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAMwBAAAAAAAAAAAAwKMBAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:56:32.105Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "register.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\register.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\register.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\register.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\register.js",
+              "ViewState": "AgIAAJkAAAAAAAAAAAAAwL8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-21T10:18:40.159Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAEIBAAAAAAAAAAAAwF4BAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T12:46:07.797Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Chat\\Index.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Chat\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Chat\\Index.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Chat\\Index.cshtml",
+              "ViewState": "AgIAAJsBAAAAAAAAAAAAAKkBAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T13:01:11.276Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ForUser.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Reviews\\ForUser.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Reviews\\ForUser.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Reviews\\ForUser.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Reviews\\ForUser.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:55.365Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "AdminViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\AdminViewModels.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\AdminViewModels.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\AdminViewModels.cs",
+              "RelativeToolTip": "TRUST\\Models\\AdminViewModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T10:12:26.556Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminBlocks\\Details.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\AdminBlocks\\Details.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\AdminBlocks\\Details.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\AdminBlocks\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAB5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:24.949Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ChatController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\ChatController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\ChatController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\ChatController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\ChatController.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAmwCUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:03.651Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIBAAAAAAAAAAAgwDABAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T06:10:31.502Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "TRUST",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\TRUST.csproj",
+              "RelativeDocumentMoniker": "TRUST\\TRUST.csproj",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\TRUST.csproj",
+              "RelativeToolTip": "TRUST\\TRUST.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T05:48:45.912Z",
+              "OwnerCaption": "TRUST"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AccountViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\AccountViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\AccountViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\AccountViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\AccountViewModel.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABYAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T04:59:27.473Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "AdminBlocksController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AdminBlocksController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\AdminBlocksController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AdminBlocksController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\AdminBlocksController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:47:47.733Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "SecurityController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SecurityController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\SecurityController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SecurityController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\SecurityController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:00:08.3Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "SellersController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SellersController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\SellersController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SellersController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\SellersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:33:31.426Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "SupportController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SupportController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\SupportController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SupportController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\SupportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:18.146Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SafetyController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SafetyController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\SafetyController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\SafetyController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\SafetyController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:35:34.044Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T11:21:57.198Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AiChatController.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AiChatController.cs",
+              "RelativeDocumentMoniker": "TRUST\\Controllers\\AiChatController.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Controllers\\AiChatController.cs",
+              "RelativeToolTip": "TRUST\\Controllers\\AiChatController.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAhwPgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:49:38.098Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "_CallUI.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Shared\\_CallUI.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Shared\\_CallUI.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Shared\\_CallUI.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Shared\\_CallUI.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T19:21:35.916Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Resources.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Safety\\Resources.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Safety\\Resources.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Safety\\Resources.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Safety\\Resources.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:54:08.419Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "MyAds.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Sellers\\MyAds.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Sellers\\MyAds.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Sellers\\MyAds.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Sellers\\MyAds.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:54:14.117Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BeenScammed.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Safety\\BeenScammed.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Safety\\BeenScammed.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Safety\\BeenScammed.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Safety\\BeenScammed.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T14:02:43.23Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AddAds.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Sellers\\AddAds.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Sellers\\AddAds.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Sellers\\AddAds.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Sellers\\AddAds.cshtml",
+              "ViewState": "AgIAANsAAAAAAAAAAAAUwO0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T11:02:15.965Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Sellers\\Edit.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Sellers\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Sellers\\Edit.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Sellers\\Edit.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAJYAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T11:02:19.167Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:46.262Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Safety\\Index.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Safety\\Index.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Safety\\Index.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Safety\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-30T14:02:44.909Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Explore.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Buyers\\Explore.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Buyers\\Explore.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Buyers\\Explore.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Buyers\\Explore.cshtml",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-21T10:35:17.923Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:46:38.032Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "VerifyEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\VerifyEmail.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\VerifyEmail.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\VerifyEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:15.225Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Verify.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Verify.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Verify.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Verify.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Verify.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:12.885Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "Support.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Support.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Support.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Support.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Support.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:11.384Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "Saved.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Saved.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Saved.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Saved.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Saved.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:09.911Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "Purchases.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Purchases.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Purchases.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Purchases.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Purchases.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:53:06.698Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T06:01:07.632Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "EditProfile.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\EditProfile.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\EditProfile.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\EditProfile.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\EditProfile.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:52:44.146Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-17T06:00:15.07Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "Choose.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Choose.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Choose.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Choose.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Choose.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T12:52:42.434Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "TrustScoreService.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\TrustScoreService.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\TrustScoreService.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\TrustScoreService.cs",
+              "RelativeToolTip": "TRUST\\Service\\TrustScoreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:52:34.571Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Account.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Account.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Account.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Account.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Account.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T05:23:37.557Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "Application.cshtml",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Application.cshtml",
+              "RelativeDocumentMoniker": "TRUST\\Views\\Account\\Application.cshtml",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Views\\Account\\Application.cshtml",
+              "RelativeToolTip": "TRUST\\Views\\Account\\Application.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-16T06:56:14.843Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ScamLang.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\ScamLang.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\ScamLang.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\ScamLang.cs",
+              "RelativeToolTip": "TRUST\\Service\\ScamLang.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:52:33.031Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "FirebaseService.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\FirebaseService.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\FirebaseService.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\FirebaseService.cs",
+              "RelativeToolTip": "TRUST\\Service\\FirebaseService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:52:27.219Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ScamAnalyzer.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\ScamAnalyzer.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\ScamAnalyzer.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\ScamAnalyzer.cs",
+              "RelativeToolTip": "TRUST\\Service\\ScamAnalyzer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:02:09.744Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ScamDetectionService.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\ScamDetectionService.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\ScamDetectionService.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\ScamDetectionService.cs",
+              "RelativeToolTip": "TRUST\\Service\\ScamDetectionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:18:18.124Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "EmailService.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\EmailService.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\EmailService.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\EmailService.cs",
+              "RelativeToolTip": "TRUST\\Service\\EmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T15:20:50.861Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "AiTrustEngine.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\AiTrustEngine.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\AiTrustEngine.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\AiTrustEngine.cs",
+              "RelativeToolTip": "TRUST\\Service\\AiTrustEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T15:21:08.519Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "FaceVerificationService.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\FaceVerificationService.cs",
+              "RelativeDocumentMoniker": "TRUST\\Service\\FaceVerificationService.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Service\\FaceVerificationService.cs",
+              "RelativeToolTip": "TRUST\\Service\\FaceVerificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T11:47:34.426Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "TrustScore.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\TrustScore.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\TrustScore.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\TrustScore.cs",
+              "RelativeToolTip": "TRUST\\Models\\TrustScore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:52:03.611Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "PurchasesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\PurchasesViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\PurchasesViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\PurchasesViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\PurchasesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:39.942Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "SafetyCheckerViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\SafetyCheckerViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\SafetyCheckerViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\SafetyCheckerViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\SafetyCheckerViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T05:35:07.663Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "FlashViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\FlashViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\FlashViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\FlashViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\FlashViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:17:05.47Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "ExploreViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\ExploreViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\ExploreViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\ExploreViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\ExploreViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T06:17:19.634Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:36.918Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "EditProfileViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\EditProfileViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\EditProfileViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\EditProfileViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\EditProfileViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:36.047Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "ChatViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\ChatViewModels.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\ChatViewModels.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\ChatViewModels.cs",
+              "RelativeToolTip": "TRUST\\Models\\ChatViewModels.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwCYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T19:05:03.57Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "BuyerOption.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\BuyerOption.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\BuyerOption.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\BuyerOption.cs",
+              "RelativeToolTip": "TRUST\\Models\\BuyerOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T12:49:29.117Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Ads.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\Ads.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\Ads.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\Ads.cs",
+              "RelativeToolTip": "TRUST\\Models\\Ads.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwCoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:23:19.656Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "AdDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\AdDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "TRUST\\Models\\AdDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Models\\AdDetailsViewModel.cs",
+              "RelativeToolTip": "TRUST\\Models\\AdDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-14T12:57:45.819Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "TRUST\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "TRUST\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAANsBAAAAAAAAAAAqwPIBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T06:52:49.698Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Program.cs",
+              "RelativeDocumentMoniker": "TRUST\\Program.cs",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\Program.cs",
+              "RelativeToolTip": "TRUST\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T06:42:56.962Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "explore.js",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\explore.js",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\js\\explore.js",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\js\\explore.js",
+              "RelativeToolTip": "TRUST\\wwwroot\\js\\explore.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-11-17T06:15:55.483Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\kendr\\AppData\\Roaming\\Microsoft\\UserSecrets\\8cbb5820-fab6-4290-8e44-e20be6fdc47f\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\8cbb5820-fab6-4290-8e44-e20be6fdc47f\\secrets.json",
+              "ToolTip": "C:\\Users\\kendr\\AppData\\Roaming\\Microsoft\\UserSecrets\\8cbb5820-fab6-4290-8e44-e20be6fdc47f\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\8cbb5820-fab6-4290-8e44-e20be6fdc47f\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-21T15:27:21.551Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\appsettings.json",
+              "RelativeDocumentMoniker": "TRUST\\appsettings.json",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\appsettings.json",
+              "RelativeToolTip": "TRUST\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-16T19:26:52.438Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "call.css",
+              "DocumentMoniker": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\css\\call.css",
+              "RelativeDocumentMoniker": "TRUST\\wwwroot\\css\\call.css",
+              "ToolTip": "C:\\Users\\kendr\\source\\repos\\TRUST\\TRUST\\wwwroot\\css\\call.css",
+              "RelativeToolTip": "TRUST\\wwwroot\\css\\call.css",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAowHsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-11-16T19:22:17.643Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

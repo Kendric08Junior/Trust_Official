@@ -1,0 +1,44 @@
+﻿<!-- INCOMING CALL (rings on any page) -->
+<div id="callIncoming" class="call-incoming" hidden>
+    <div class="call-incoming-card">
+        <div class="call-avatar" id="callIncomingAvatar">?</div>
+        <div class="call-incoming-text">
+            <strong id="callIncomingName">Someone</strong>
+            <span id="callIncomingType">Incoming call…</span>
+        </div>
+        <button type="button" class="call-round call-decline" id="callDecline" title="Decline">
+            <i class="bi bi-telephone-x-fill"></i>
+        </button>
+        <button type="button" class="call-round call-accept" id="callAccept" title="Accept">
+            <i class="bi bi-telephone-fill"></i>
+        </button>
+    </div>
+</div>
+
+<!-- ACTIVE CALL SCREEN -->
+<div id="callOverlay" class="call-overlay" hidden>
+    <video id="callRemoteVideo" class="call-remote" autoplay playsinline></video>
+
+    <div class="call-audio-only">
+        <div class="call-avatar big" id="callAvatar">?</div>
+    </div>
+
+    <div class="call-top">
+        <div class="call-peer" id="callPeer"></div>
+        <div class="call-status" id="callStatus"></div>
+    </div>
+
+    <video id="callLocalVideo" class="call-local" autoplay playsinline muted></video>
+
+    <div class="call-controls">
+        <button type="button" class="call-round call-ctrl" id="callMute" title="Mute">
+            <i class="bi bi-mic-fill"></i>
+        </button>
+        <button type="button" class="call-round call-ctrl" id="callCam" title="Camera on/off">
+            <i class="bi bi-camera-video-fill"></i>
+        </button>
+        <button type="button" class="call-round call-decline" id="callHang" title="Hang up">
+            <i class="bi bi-telephone-x-fill"></i>
+        </button>
+    </div>
+</div>

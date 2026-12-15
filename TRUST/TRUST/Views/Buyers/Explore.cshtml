@@ -1,0 +1,237 @@
+@model TRUST.Models.ExploreViewModel
+@{
+    ViewData["Title"] = "Explore";
+
+    var deviceTypes = new[] { "Smartphones", "Laptops", "Tablets", "Gaming Consoles", "Smartwatches",
+                              "Headphones & Audio", "Cameras", "TVs & Monitors", "Other" };
+
+    var brands = new[] { "Apple", "Samsung", "HP", "Dell", "Lenovo", "Sony", "Huawei", "Xiaomi",
+                         "Nintendo", "Microsoft", "Canon", "JBL", "Other" };
+
+    var conditions = new[] { "New", "Slightly used", "Used" };
+
+    var locations = new[] { "Johannesburg", "Sandton", "Midrand", "Pretoria", "Cape Town", "Durban",
+                            "Gqeberha", "Bloemfontein", "Polokwane", "Nelspruit", "Kimberley" };
+}
+
+<!-- ================= HERO SEARCH ================= -->
+<section class="hero-section py-5 rounded-4">
+    <div class="container">
+
+        <div class="text-center mb-4">
+            <h1 class="fw-bold display-5">Find Trusted Sellers Near You</h1>
+            <p class="text-muted">Buy and sell safely with verified sellers across South Africa.</p>
+        </div>
+
+        <form method="get" asp-controller="Buyers" asp-action="Explore" class="search-card shadow-lg">
+
+            <div class="search-main mb-4">
+                <i class="bi bi-search text-muted"></i>
+                <input type="text" name="q" value="@Model.Q"
+                       class="form-control border-0 shadow-none"
+                       placeholder="Search phones, laptops, consoles..."
+                       autocomplete="off" data-search-suggest="true" />
+            </div>
+
+            <div class="search-filters">
+
+                <select name="deviceType" class="form-select">
+                    <option value="">Device Type</option>
+                    @foreach (var d in deviceTypes)
+                    {
+                        <option value="@d" selected="@(Model.DeviceType == d)">@d</option>
+                    }
+                </select>
+
+                <div class="location-group">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <select name="location">
+                        <option value="">All locations</option>
+                        @foreach (var l in locations)
+                        {
+                            <option value="@l" selected="@(Model.Location == l)">@l</option>
+                        }
+                    </select>
+                </div>
+
+                <select name="brand" class="form-select">
+                    <option value="">Brand</option>
+                    @foreach (var b in brands)
+                    {
+                        <option value="@b" selected="@(Model.Brand == b)">@b</option>
+                    }
+                </select>
+
+                <select name="condition" class="form-select">
+                    <option value="">Condition</option>
+                    @foreach (var c in conditions)
+                    {
+                        <option value="@c" selected="@(Model.Condition == c)">@c</option>
+                    }
+                </select>
+
+                <input type="number" name="minPrice" value="@Model.MinPrice" min="0" class="form-control" placeholder="Min Price" />
+                <input type="number" name="maxPrice" value="@Model.MaxPrice" min="0" class="form-control" placeholder="Max Price" />
+
+                <label class="verified-toggle">
+                    <input type="checkbox" name="verifiedOnly" value="true" checked="@Model.VerifiedOnly" />
+                    <i class="bi bi-patch-check-fill text-primary"></i> Verified sellers only
+                </label>
+
+                <button type="submit" class="btn-search">Search</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+<div class="trust-row">
+    <span><i class="bi bi-patch-check-fill"></i> Verified sellers</span>
+    <span><i class="bi bi-shield-check"></i> Secure transactions</span>
+    <span><i class="bi bi-geo-alt"></i> Local deals</span>
+    <span><i class="bi bi-star"></i> Rated buyers</span>
+</div>
+
+<!-- ================= RESULTS ================= -->
+<div class="container py-5">
+
+    <div class="mb-4 d-flex justify-content-between align-items-center flex-wrap gap-2">
+        <div>
+            <h4 class="fw-bold mb-0">@(Model.HasFilters ? "Search results" : "Latest listings")</h4>
+            <small class="text-muted">
+                @Model.TotalCount @(Model.TotalCount == 1 ? "item" : "items")
+                @if (Model.HasFilters)
+                {
+                    <a asp-action="Explore" class="ms-2 text-decoration-none">Clear filters</a>
+                }
+            </small>
+        </div>
+
+        <form method="get" asp-action="Explore" class="m-0">
+            <input type="hidden" name="q" value="@Model.Q" />
+            <input type="hidden" name="deviceType" value="@Model.DeviceType" />
+            <input type="hidden" name="location" value="@Model.Location" />
+            <input type="hidden" name="brand" value="@Model.Brand" />
+            <input type="hidden" name="condition" value="@Model.Condition" />
+            <input type="hidden" name="minPrice" value="@Model.MinPrice" />
+            <input type="hidden" name="maxPrice" value="@Model.MaxPrice" />
+            @if (Model.VerifiedOnly)
+            {
+                <input type="hidden" name="verifiedOnly" value="true" />
+            }
+
+            <select name="sort" class="form-select w-auto premium-sort" data-autosubmit="true">
+                @if (!string.IsNullOrWhiteSpace(Model.Q))
+                {
+                    <option value="relevance" selected="@(Model.Sort == "relevance")">Sort: Best match</option>
+                }
+                <option value="newest" selected="@(Model.Sort == "newest")">Sort: Newest</option>
+                <option value="priceAsc" selected="@(Model.Sort == "priceAsc")">Price: low to high</option>
+                <option value="priceDesc" selected="@(Model.Sort == "priceDesc")">Price: high to low</option>
+            </select>
+        </form>
+    </div>
+
+    @if (Model.Ads.Count == 0)
+    {
+        <div class="text-center py-5">
+            <i class="bi bi-search" style="font-size:3rem; color:#94a3b8;"></i>
+            <h5 class="fw-bold mt-3">Nothing found</h5>
+            <p class="text-muted">
+                @(Model.HasFilters ? "Try removing a filter or searching for something else." : "No ads have been posted yet.")
+            </p>
+            @if (Model.HasFilters)
+            {
+                <a asp-action="Explore" class="btn btn-primary rounded-pill px-4">Clear filters</a>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="row g-4">
+            @foreach (var ad in Model.Ads)
+            {
+                var image = ad.ImageUrls.FirstOrDefault();
+                var isNew = (DateTime.UtcNow - ad.CreatedAt).TotalDays <= 3;
+                var sellerVerified = Model.VerifiedSellerIds.Contains(ad.SellerId);
+
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <a asp-controller="Buyers" asp-action="Details" asp-route-id="@ad.Id"
+                       class="card elite-card border-0 h-100 text-decoration-none text-reset">
+
+                        <div class="elite-media">
+                            @if (!string.IsNullOrEmpty(image))
+                            {
+                                <img src="@image" alt="@ad.Title" loading="lazy">
+                            }
+                            else
+                            {
+                                <div class="d-flex align-items-center justify-content-center bg-light" style="height:200px;">
+                                    <i class="bi bi-image" style="font-size:2.5rem; color:#cbd5e1;"></i>
+                                </div>
+                            }
+
+                            @if (isNew)
+                            {
+                                <span class="elite-badge new">⚡ Just Dropped</span>
+                            }
+
+                            @if (sellerVerified)
+                            {
+                                <span class="elite-badge verified">✔ Verified</span>
+                            }
+
+                            @if (ad.VideoUrls.Count > 0)
+                            {
+                                <span class="elite-badge ai" style="top:auto; bottom:12px; left:auto; right:12px;">
+                                    <i class="bi bi-play-fill"></i> Video
+                                </span>
+                            }
+                        </div>
+
+                        <div class="card-body">
+                            <h6 class="elite-title">@ad.Title</h6>
+                            <div class="elite-price">@($"R{ad.Price:N0}")</div>
+                            <div class="elite-meta">
+                                @if (!string.IsNullOrEmpty(ad.Condition)) { <span>@ad.Condition • </span> }
+                                📍 @ad.Location
+                            </div>
+                            <div class="elite-meta">
+                                by @ad.SellerName
+                                @if (sellerVerified)
+                                {
+                                    <i class="bi bi-patch-check-fill text-primary ms-1" title="Verified seller"></i>
+                                }
+                            </div>
+                        </div>
+
+                    </a>
+                </div>
+            }
+        </div>
+
+        @* ================= PAGING ================= *@
+        @if (Model.TotalPages > 1)
+        {
+            <nav class="mt-5 d-flex justify-content-center">
+                <ul class="pagination">
+                    @for (int p = 1; p <= Model.TotalPages; p++)
+                    {
+                        <li class="page-item @(p == Model.Page ? "active" : "")">
+                            <a class="page-link"
+                               href="@Url.Action("Explore", new {
+                                   q = Model.Q, deviceType = Model.DeviceType, location = Model.Location,
+                                   brand = Model.Brand, condition = Model.Condition,
+                                   minPrice = Model.MinPrice, maxPrice = Model.MaxPrice,
+                                   verifiedOnly = (Model.VerifiedOnly ? "true" : null),
+                                   sort = Model.Sort, page = p })">@p</a>
+                        </li>
+                    }
+                </ul>
+            </nav>
+        }
+    }
+</div>
+
+@section Scripts {
+    <script src="~/js/explore.js" asp-append-version="true"></script>
+}

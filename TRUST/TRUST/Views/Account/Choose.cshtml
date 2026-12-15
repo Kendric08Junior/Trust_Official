@@ -1,0 +1,38 @@
+﻿@{
+    ViewData["Title"] = "Welcome to TRUST";
+    Layout = "_Layout";
+}
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <img src="~/image/trust.png" class="app-icon-topright" />
+
+        <div class="auth-title">Welcome to TRUST</div>
+
+        <p class="text-center mb-4">
+            Create meaningful connections with confidence and privacy.
+        </p>
+
+        <a asp-controller="Account" asp-action="Login"
+           class="btn btn-primary-custom w-100 mb-3">
+            Log In with Email
+        </a>
+
+        <a asp-controller="Account" asp-action="LoginWithGoogle"
+           class="btn btn-outline-primary w-100 mb-3">
+            Log In with Google
+        </a>
+
+        <div class="auth-links mt-3 text-center">
+            <span>New here?</span>
+            <a asp-controller="Account" asp-action="Register"
+               class="link-blue ms-2">
+                Create Account
+            </a>
+        </div>
+
+    </div>
+
+</div>

@@ -1,0 +1,133 @@
+﻿@model TRUST.Models.UsersViewModel
+@{
+    ViewData["Title"] = "Admin: users";
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .u-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 24px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .u-avatar {
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        object-fit: cover;
+        background: #e2e8f0;
+    }
+</style>
+
+<div class="container py-4">
+    <h2 class="fw-bold mb-3"><i class="bi bi-shield-lock me-2"></i> Admin</h2>
+
+    <ul class="nav nav-pills mb-4">
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Admin" asp-action="Index">
+                Reported ads @await Component.InvokeAsync("AdminCount", new { kind = "reports" })
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Admin" asp-action="Verifications">
+                Verifications
+                @if (Model.PendingVerifications > 0)
+                {
+                    <span class="badge bg-danger ms-1">@Model.PendingVerifications</span>
+                }
+            </a>
+        </li>
+        <li class="nav-item"><a class="nav-link active" asp-controller="Admin" asp-action="Users">Users</a></li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="AdminBlocks" asp-action="Index">
+                Block reports @await Component.InvokeAsync("AdminCount", new { kind = "blocks" })
+            </a>
+        </li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminReviews" asp-action="Index">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminComments" asp-action="Index">Comments @await Component.InvokeAsync("AdminCount", new { kind = "comments" })</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="AdminComments" asp-action="Index">Comments @await Component.InvokeAsync("AdminCount", new { kind = "comments" })</a></li>
+    </ul>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-warning">@TempData["Error"]</div>
+    }
+
+    <form method="get" asp-action="Users" class="d-flex gap-2 mb-3">
+        <input type="text" name="search" value="@Model.Search" class="form-control" placeholder="Search by name or email..." />
+        <button class="btn btn-dark rounded-pill px-4">Search</button>
+    </form>
+
+    <div class="u-card">
+        @if (Model.Items.Count == 0)
+        {
+            <p class="text-muted text-center mb-0">No users found.</p>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="table align-middle mb-0">
+                    <thead>
+                        <tr class="text-muted small">
+                            <th>User</th>
+                            <th>Location</th>
+                            <th>Status</th>
+                            <th class="text-end">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var u in Model.Items)
+                        {
+                            <tr>
+                                <td>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="@u.ProfilePhotoUrl" class="u-avatar" alt="" />
+                                        <div>
+                                            <div class="fw-semibold">@u.Name</div>
+                                            <div class="text-muted small">@u.Email</div>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td>@u.Location</td>
+                                <td>
+                                    @if (u.IsAdmin)
+                                    {
+                                        <span class="badge bg-dark">Admin</span>
+                                    }
+                                    @if (u.IsVerified)
+                                    {
+                                        <span class="badge bg-success">Verified</span>
+                                    }
+                                </td>
+                                <td class="text-end">
+                                    <div class="d-inline-flex gap-2">
+                                        <a asp-action="EditUser" asp-route-uid="@u.Uid"
+                                           class="btn btn-outline-secondary btn-sm rounded-pill px-3">
+                                            <i class="bi bi-pencil me-1"></i> Edit
+                                        </a>
+                                        <form asp-action="DeleteUser" method="post" class="m-0"
+                                              onsubmit="return confirm('Delete @u.Name? This removes their account and all their ads. It can\'t be undone.');">
+                                            <input type="hidden" name="uid" value="@u.Uid" />
+                                            <button type="submit" class="btn btn-outline-danger btn-sm rounded-pill px-3">
+                                                <i class="bi bi-trash me-1"></i> Delete
+                                            </button>
+                                        </form>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </div>
+</div>

@@ -1,0 +1,179 @@
+@{
+    ViewData["Title"] = "Privacy Policy";
+}
+
+<style>
+    html { scroll-behavior: smooth; }
+    .pp-wrap { max-width: 1100px; margin: 0 auto; padding: 24px 16px 60px; }
+    .pp-hero { background: linear-gradient(135deg, #2563eb, #7c3aed); color: #fff; border-radius: 24px; padding: 40px 32px; box-shadow: 0 18px 40px rgba(37,99,235,.25); }
+    .pp-hero .bi { font-size: 44px; }
+    .pp-hero h1 { font-weight: 800; margin: 8px 0 6px; font-size: clamp(1.8rem, 4vw, 2.6rem); }
+    .pp-hero p { max-width: 620px; opacity: .92; margin: 0 0 16px; }
+    .pp-pill { display: inline-block; background: rgba(255,255,255,.18); border-radius: 999px; padding: 6px 14px; font-size: .85rem; }
+    .pp-quick { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 22px 0; }
+    .pp-q, .pp-toc, .pp-card { background: #fff; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,.06); }
+    .pp-q { padding: 18px; }
+    .pp-q .bi { font-size: 24px; color: #2563eb; }
+    .pp-q strong { display: block; margin: 8px 0 2px; }
+    .pp-q span { color: #64748b; font-size: .9rem; }
+    .pp-layout { display: grid; grid-template-columns: 1fr; gap: 22px; align-items: start; }
+    .pp-toc { padding: 18px; }
+    .pp-toc h6 { font-weight: 700; margin-bottom: 10px; }
+    .pp-toc nav { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; }
+    .pp-toc a { display: block; padding: 7px 10px; border-radius: 10px; color: #334155; text-decoration: none; font-size: .9rem; }
+    .pp-toc a:hover { background: #eff6ff; color: #2563eb; }
+    @@media (min-width: 992px) {
+        .pp-layout { grid-template-columns: 270px 1fr; }
+        .pp-toc { position: sticky; top: 90px; }
+        .pp-toc nav { grid-template-columns: 1fr; }
+    }
+    .pp-card { padding: 26px; margin-bottom: 18px; scroll-margin-top: 90px; }
+    .pp-card h2 { font-size: 1.15rem; font-weight: 700; display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
+    .pp-num { width: 36px; height: 36px; flex: 0 0 36px; border-radius: 12px; background: #eff6ff; color: #2563eb; display: inline-flex; align-items: center; justify-content: center; font-size: .95rem; }
+    .pp-card p, .pp-card li { color: #475569; line-height: 1.7; }
+    .pp-card p:last-child { margin-bottom: 0; }
+    .pp-card ul { padding-left: 1.2rem; margin: 0; }
+    .pp-card li::marker { color: #2563eb; }
+    .pp-note { background: #fff7ed; border-left: 4px solid #f59e0b; border-radius: 12px; padding: 12px 14px; }
+    .pp-note p { color: #92400e; margin: 0; }
+    .pp-contact { background: linear-gradient(135deg, #2563eb, #7c3aed); }
+    .pp-contact h2, .pp-contact p { color: #fff; }
+    .pp-contact .pp-num { background: rgba(255,255,255,.2); color: #fff; }
+    .pp-contact a.pp-btn { display: inline-block; margin-top: 12px; background: #fff; color: #2563eb; font-weight: 600; border-radius: 12px; padding: 10px 18px; text-decoration: none; }
+</style>
+
+<div class="pp-wrap">
+
+    <div class="pp-hero">
+        <i class="bi bi-shield-lock"></i>
+        <h1>Privacy Policy</h1>
+        <p>How TRUST looks after your information, in plain language.</p>
+        <span class="pp-pill"><i class="bi bi-calendar-check me-1" style="font-size:.9rem"></i>Last updated: 30 November 2026</span>
+    </div>
+
+    <div class="pp-quick">
+        <div class="pp-q"><i class="bi bi-ban"></i><strong>We never sell your data</strong><span>Your information is not for sale.</span></div>
+        <div class="pp-q"><i class="bi bi-chat-dots"></i><strong>Chats stay private</strong><span>Only you and the other person see them.</span></div>
+        <div class="pp-q"><i class="bi bi-key"></i><strong>Passwords are scrambled</strong><span>Never stored as plain text.</span></div>
+        <div class="pp-q"><i class="bi bi-person-x"></i><strong>You are in control</strong><span>Ask us to fix or delete your data.</span></div>
+    </div>
+
+    <div class="pp-layout">
+
+        <aside class="pp-toc">
+            <h6><i class="bi bi-list-ul me-2"></i>On this page</h6>
+            <nav>
+                <a href="#s1">1. Who is responsible</a>
+                <a href="#s2">2. What we collect</a>
+                <a href="#s3">3. Why we use it</a>
+                <a href="#s4">4. Who can see it</a>
+                <a href="#s5">5. Service providers</a>
+                <a href="#s6">6. How long we keep it</a>
+                <a href="#s7">7. How we protect it</a>
+                <a href="#s8">8. Cookies</a>
+                <a href="#s9">9. Your rights</a>
+                <a href="#s10">10. Children</a>
+                <a href="#s11">11. Safety reminder</a>
+                <a href="#s12">12. Changes</a>
+                <a href="#s13">13. Contact us</a>
+            </nav>
+        </aside>
+
+        <div>
+
+            <section class="pp-card" id="s1">
+                <h2><span class="pp-num">1</span>Who is responsible for your information</h2>
+                <p>TRUST is a marketplace run by Di-Core Labs, based in South Africa. We handle your personal information in line with the Protection of Personal Information Act (POPIA). Di-Core Labs is the responsible party for the personal information collected on TRUST. If you have any privacy questions, contact us at <strong>hello@dicorelabs.com</strong>.</p>
+            </section>
+
+            <section class="pp-card" id="s2">
+                <h2><span class="pp-num">2</span>What we collect</h2>
+                <ul>
+                    <li><strong>Account details:</strong> your name, email address, phone number and your password (stored securely in scrambled form, never as plain text).</li>
+                    <li><strong>Listings:</strong> the ads you post, including descriptions, prices, photos and your general location or area.</li>
+                    <li><strong>Chat messages:</strong> messages you send and receive on TRUST between buyers and sellers.</li>
+                    <li><strong>Reports:</strong> reports you make about other users or ads, and reports made about you.</li>
+                    <li><strong>Reviews:</strong> ratings and comments you write about people you chatted with, and reviews written about you.</li>
+                    <li><strong>Scam checker searches:</strong> phone numbers, emails, bank accounts or links you look up, and any scam reports you submit.</li>
+                    <li><strong>Technical information:</strong> basic data such as your browser type and login sessions, so the site works and stays secure.</li>
+                </ul>
+            </section>
+
+            <section class="pp-card" id="s3">
+                <h2><span class="pp-num">3</span>Why we use your information</h2>
+                <ul>
+                    <li>To create and manage your account and let buyers and sellers contact each other.</li>
+                    <li>To show your ads to other users.</li>
+                    <li>To send you notifications, for example an email when someone messages you.</li>
+                    <li>To keep TRUST safe: chat messages and links are automatically checked for signs of scams, and we may review reported content or accounts.</li>
+                    <li>To suspend or remove accounts that break our rules.</li>
+                    <li>To answer your questions through our help assistant and support.</li>
+                    <li>To meet our legal obligations.</li>
+                </ul>
+            </section>
+
+            <section class="pp-card" id="s4">
+                <h2><span class="pp-num">4</span>Who can see your information</h2>
+                <p>Your name (or display name) and your ads are visible to other users. Your chat messages are only visible to you and the person you are chatting with. We may look at a conversation if it has been reported or flagged for possible fraud. We do not sell your personal information.</p>
+                <p>Reviews are shown without the writer's name, so the person reviewed will not see who wrote them. Our team can see who wrote a review so we can deal with fake or abusive ones.</p>
+            </section>
+
+            <section class="pp-card" id="s5">
+                <h2><span class="pp-num">5</span>Service providers we use</h2>
+                <p>To run TRUST we use trusted third-party services, including cloud database hosting (Google Firebase / Firestore), email delivery for notifications, and an AI service that powers the help assistant. Some of these providers may store or process information outside South Africa. We only share what is needed for them to do their job.</p>
+                <p>Please do not type sensitive personal details, such as bank card numbers or ID numbers, into the help assistant.</p>
+            </section>
+
+            <section class="pp-card" id="s6">
+                <h2><span class="pp-num">6</span>How long we keep your information</h2>
+                <p>We keep your information while your account is active. If you delete your account, we remove your personal information, except where we must keep certain records for safety, fraud prevention or legal reasons (for example, reports about a scammer).</p>
+            </section>
+
+            <section class="pp-card" id="s7">
+                <h2><span class="pp-num">7</span>How we protect your information</h2>
+                <p>We use secure connections (HTTPS), protect passwords, and limit who can access the database. No system is 100% secure, so please use a strong, unique password and never share it. Never share your one-time PINs or bank logins with anyone on TRUST.</p>
+            </section>
+
+            <section class="pp-card" id="s8">
+                <h2><span class="pp-num">8</span>Cookies</h2>
+                <p>We use cookies that are needed to keep you logged in and to keep the site secure. We do not use cookies to sell your data.</p>
+            </section>
+
+            <section class="pp-card" id="s9">
+                <h2><span class="pp-num">9</span>Your rights under POPIA</h2>
+                <p>You have the right to:</p>
+                <ul>
+                    <li>ask what personal information we hold about you;</li>
+                    <li>ask us to correct or update it;</li>
+                    <li>ask us to delete it, or delete your account yourself from your settings;</li>
+                    <li>object to us using your information in certain ways;</li>
+                    <li>complain to the Information Regulator of South Africa at <a href="https://inforegulator.org.za" target="_blank" rel="noopener">inforegulator.org.za</a> if you believe your information has been mishandled.</li>
+                </ul>
+            </section>
+
+            <section class="pp-card" id="s10">
+                <h2><span class="pp-num">10</span>Children</h2>
+                <p>TRUST is for people aged 18 and older. We do not knowingly collect information from children. If you believe a child has created an account, please contact us so we can remove it.</p>
+            </section>
+
+            <section class="pp-card" id="s11">
+                <h2><span class="pp-num">11</span>Safety reminder</h2>
+                <div class="pp-note">
+                    <p><i class="bi bi-exclamation-triangle me-2"></i>TRUST helps people connect, but we cannot control what happens outside the platform. Do not pay before you have seen the item, avoid paying outside TRUST where you can, and report anything suspicious using the report button.</p>
+                </div>
+            </section>
+
+            <section class="pp-card" id="s12">
+                <h2><span class="pp-num">12</span>Changes to this policy</h2>
+                <p>We may update this policy from time to time. The date at the top shows when it was last changed. If we make big changes, we will let you know on the site.</p>
+            </section>
+
+            <section class="pp-card pp-contact" id="s13">
+                <h2><span class="pp-num"><i class="bi bi-envelope"></i></span>Contact us</h2>
+                <p>Questions or requests about your information? We are happy to help.</p>
+                <a class="pp-btn" href="mailto:hello@dicorelabs.com"><i class="bi bi-envelope me-2"></i>hello@dicorelabs.com</a>
+            </section>
+
+        </div>
+    </div>
+</div>

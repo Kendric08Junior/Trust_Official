@@ -1,0 +1,43 @@
+/* Warnings and the "Check this message" button inside the chat */
+.scam-warn {
+    margin-top: 6px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 13px;
+    line-height: 1.35;
+    text-align: left;
+}
+.scam-warn-med  { background: #fef9c3; color: #713f12; border: 1px solid #fde68a; }
+.scam-warn-high { background: #fee2e2; color: #7f1d1d; border: 1px solid #fecaca; }
+.scam-warn-title { font-weight: 700; }
+.scam-warn ul { margin: 4px 0 4px 18px; padding: 0; }
+.scam-warn-tip { font-size: 12px; opacity: .9; }
+
+.scam-check-btn {
+    margin-top: 4px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #2563eb;
+    font-size: 12px;
+    cursor: pointer;
+}
+.scam-check-btn:hover { text-decoration: underline; }
+
+.scam-detail {
+    margin-top: 6px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #0f172a;
+    font-size: 13px;
+    text-align: left;
+}
+.scam-detail[hidden] { display: none; }
+.scam-detail-head { font-weight: 600; margin-bottom: 6px; }
+.scam-detail-sub { font-weight: 600; margin-top: 8px; }
+.scam-detail ul { margin: 4px 0 0 18px; padding: 0; }
+.scam-detail li { margin-bottom: 6px; }
+.scam-detail li span { color: #64748b; font-size: 12px; }
+.scam-detail-link { display: inline-block; margin-top: 8px; font-size: 12px; }

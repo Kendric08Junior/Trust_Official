@@ -1,0 +1,171 @@
+@model TRUST.Models.Ads
+@using System.Globalization
+@{
+    ViewData["Title"] = "Edit Ad";
+
+    var categories = new[] { "Electronics", "Vehicles", "Property", "Fashion", "Services", "Jobs", "Sports", "Furniture", "Other" };
+
+    var deviceTypes = new[] { "Smartphones", "Laptops", "Tablets", "Gaming Consoles", "Smartwatches",
+                              "Headphones & Audio", "Cameras", "TVs & Monitors", "Other" };
+
+    var brands = new[] { "Apple", "Samsung", "HP", "Dell", "Lenovo", "Sony", "Huawei", "Xiaomi",
+                         "Nintendo", "Microsoft", "Canon", "JBL", "Other" };
+
+    var conditions = new[] { "New", "Slightly used", "Used" };
+
+    var provinces = new[] { "Gauteng", "Western Cape", "KwaZulu-Natal", "Eastern Cape", "Free State",
+                            "Limpopo", "Mpumalanga", "North West", "Northern Cape" };
+}
+
+<style>
+    body {
+        background: linear-gradient(135deg, #0f172a, #020617);
+    }
+
+    .glass-card {
+        background: rgba(255,255,255,0.08);
+        backdrop-filter: blur(18px);
+        border-radius: 20px;
+        border: 1px solid rgba(255,255,255,0.12);
+        box-shadow: 0 25px 60px rgba(0,0,0,0.45);
+    }
+
+    .form-control,
+    .form-select {
+        background: rgba(255,255,255,0.95);
+        border-radius: 12px;
+        border: none;
+        padding: 12px;
+        font-weight: 500;
+    }
+
+        .form-control:focus,
+        .form-select:focus {
+            box-shadow: 0 0 0 2px #3b82f6;
+        }
+
+    .text-white-soft {
+        color: rgba(255,255,255,0.85);
+    }
+
+    .thumb {
+        width: 90px;
+        height: 90px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="glass-card p-4 mb-4">
+
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-danger">@TempData["Error"]</div>
+        }
+
+        <h2 class="fw-bold text-white mb-4">
+            <i class="bi bi-pencil-square me-2"></i> Edit Ad
+        </h2>
+
+        <form asp-action="Edit" method="post">
+            <input type="hidden" name="id" value="@Model.Id" />
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Title</label>
+                <input name="title" class="form-control" value="@Model.Title" maxlength="100" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Category</label>
+                <select name="category" class="form-select" required>
+                    <option value="">Select Category</option>
+                    @foreach (var c in categories)
+                    {
+                        <option value="@c" selected="@(Model.Category == c)">@c</option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Device type</label>
+                <select name="deviceType" class="form-select">
+                    <option value="">Select device type</option>
+                    @foreach (var d in deviceTypes)
+                    {
+                        <option value="@d" selected="@(Model.DeviceType == d)">@d</option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Brand</label>
+                <select name="brand" class="form-select">
+                    <option value="">Select brand</option>
+                    @foreach (var b in brands)
+                    {
+                        <option value="@b" selected="@(Model.Brand == b)">@b</option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Condition</label>
+                <select name="condition" class="form-select" required>
+                    <option value="">Select condition</option>
+                    @foreach (var c in conditions)
+                    {
+                        <option value="@c" selected="@(Model.Condition == c)">@c</option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Price (R)</label>
+                <input name="price" type="number" step="0.01" min="1" class="form-control"
+                       value="@Model.Price.ToString(CultureInfo.InvariantCulture)" required />
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Description</label>
+                <textarea name="description" class="form-control" rows="4">@Model.Description</textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label text-white-soft">Province</label>
+                <select name="province" class="form-select">
+                    <option value="">Select Province</option>
+                    @foreach (var p in provinces)
+                    {
+                        <option value="@p" selected="@(Model.Province == p)">@p</option>
+                    }
+                </select>
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label text-white-soft">Location (suburb or city)</label>
+                <input name="location" class="form-control" value="@Model.Location" required />
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label text-white-soft">Photos and video</label>
+                <div class="d-flex gap-2 flex-wrap">
+                    @foreach (var img in Model.ImageUrls)
+                    {
+                        <img src="@img" class="thumb" alt="Photo" />
+                    }
+                    @if (Model.VideoUrls.Count > 0)
+                    {
+                        <span class="badge bg-secondary align-self-center">@Model.VideoUrls.Count video(s)</span>
+                    }
+                </div>
+                <small class="text-white-soft">Changing photos and videos isn't available yet.</small>
+            </div>
+
+            <div class="d-flex gap-2">
+                <button type="submit" class="btn btn-success fw-bold px-4">Save changes</button>
+                <a asp-action="MyAds" class="btn btn-outline-light">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>

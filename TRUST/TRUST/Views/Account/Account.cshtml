@@ -1,0 +1,371 @@
+@model TRUST.Models.AccountViewModel
+@{
+    ViewData["Title"] = "Account";
+
+    var isSeller = Model.Role == "Seller";
+
+    var hasPhoto = !string.IsNullOrWhiteSpace(Model.ProfileImageUrl) && !Model.ProfileImageUrl.Contains("user.png");
+    var hasBio = !string.IsNullOrWhiteSpace(Model.Bio);
+    var hasLocation = !string.IsNullOrWhiteSpace(Model.Location);
+ //   var idSubmitted = Model.IdType == "SA_ID" || Model.IdType == "Passport";
+
+    var steps = new List<(string Label, bool Done, string Hint)>
+    {
+        ("Profile photo", hasPhoto, "Add a clear photo of your face"),
+        ("Bio", hasBio, "Tell people a little about yourself"),
+        ("Location", hasLocation, "Add your suburb or city"),
+      //  ("ID or passport submitted", idSubmitted, "Optional, but it helps you get verified"),
+        ("Selfie submitted", true, ""),
+        ("Identity verified", Model.IsVerified, Model.VerificationStatus == "Rejected" ? "Rejected: open Verify to try again" : "Waiting for review")
+    };
+
+    var done = steps.Count(s => s.Done);
+
+    var scoreLabel = Model.TrustScore switch
+    {
+        < 30 => "Just starting",
+        < 60 => "Building trust",
+        < 85 => "Trusted",
+        _ => "Highly trusted"
+    };
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .acc-card {
+        background: #fff;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+        padding: 26px;
+        height: 100%;
+    }
+
+    /* ---------- header ---------- */
+    .acc-banner {
+        height: 120px;
+        border-radius: 20px 20px 0 0;
+        background: linear-gradient(135deg, #2563eb, #7c3aed);
+    }
+
+    .acc-head {
+        background: #fff;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+        overflow: hidden;
+    }
+
+    .acc-head-body {
+        padding: 0 28px 26px;
+        display: flex;
+        gap: 24px;
+        align-items: flex-end;
+        flex-wrap: wrap;
+    }
+
+    .acc-avatar {
+        width: 112px;
+        height: 112px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 5px solid #fff;
+        margin-top: -56px;
+        background: #e2e8f0;
+    }
+
+    .acc-name {
+        font-weight: 800;
+        margin: 0;
+    }
+
+    .pill {
+        display: inline-block;
+        font-size: .75rem;
+        font-weight: 600;
+        padding: 3px 12px;
+        border-radius: 999px;
+        background: #dbeafe;
+        color: #1e40af;
+    }
+
+    .pill.ok { background: #dcfce7; color: #166534; }
+    .pill.no { background: #e2e8f0; color: #475569; }
+
+    /* ---------- trust ring (pure CSS) ---------- */
+    .ring {
+        --score: 0;
+        width: 130px;
+        height: 130px;
+        border-radius: 50%;
+        background: conic-gradient(#2563eb calc(var(--score) * 1%), #e2e8f0 0);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto;
+    }
+
+    .ring-inner {
+        width: 100px;
+        height: 100px;
+        border-radius: 50%;
+        background: #fff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .ring-inner strong { font-size: 1.6rem; line-height: 1; }
+    .ring-inner span { font-size: .7rem; color: #64748b; }
+
+    /* ---------- checklist ---------- */
+    .check-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    .check-row:last-child { border-bottom: none; }
+
+    .check-icon {
+        width: 28px;
+        height: 28px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: .9rem;
+    }
+
+    .check-icon.done { background: #dcfce7; color: #166534; }
+    .check-icon.todo { background: #f1f5f9; color: #94a3b8; }
+
+    /* ---------- quick links ---------- */
+    .quick-link {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 14px;
+        border-radius: 14px;
+        color: #0f172a;
+        text-decoration: none;
+        font-weight: 600;
+        transition: .2s;
+    }
+
+    .quick-link:hover {
+        background: #eff6ff;
+        color: #2563eb;
+    }
+
+    .quick-link i {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: #eff6ff;
+        color: #2563eb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .section-title {
+        font-weight: 700;
+        margin-bottom: 14px;
+    }
+</style>
+
+<div class="container py-4">
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <!-- ================= HEADER ================= -->
+    <div class="acc-head mb-4">
+        <div class="acc-banner"></div>
+
+        <div class="acc-head-body">
+            <img src="@Model.ProfileImageUrl" alt="Profile photo" class="acc-avatar" />
+
+            <div class="flex-grow-1 pt-3">
+                <h3 class="acc-name">@Model.FullName</h3>
+                <div class="text-muted small mb-2">@Model.Email</div>
+
+                <div class="d-flex flex-wrap gap-2 align-items-center">
+                    <span class="pill">@(isSeller ? "Seller" : "Buyer")</span>
+
+                    @if (Model.IsVerified)
+                    {
+                        <span class="pill ok"><i class="bi bi-patch-check-fill me-1"></i>Verified</span>
+                    }
+                    else
+                    {
+                        <span class="pill no">Not verified yet</span>
+                    }
+
+                    @if (hasLocation)
+                    {
+                        <span class="text-muted small"><i class="bi bi-geo-alt-fill me-1"></i>@Model.Location</span>
+                    }
+
+                    @if (Model.MemberSince != null)
+                    {
+                        <span class="text-muted small">Member since @Model.MemberSince.Value.ToString("MMMM yyyy")</span>
+                    }
+                </div>
+
+                @if (hasBio)
+                {
+                    <p class="mt-2 mb-0" style="max-width: 560px;">@Model.Bio</p>
+                }
+            </div>
+
+            <div class="pt-3">
+                <a asp-action="EditProfile" class="btn btn-primary rounded-pill px-4">
+                    <i class="bi bi-pencil-square me-1"></i> Edit profile
+                </a>
+            </div>
+        </div>
+    </div>
+
+    @if (!Model.IsVerified)
+    {
+        <div class="alert @(Model.VerificationStatus == "Rejected" ? "alert-danger" : "alert-info") d-flex justify-content-between align-items-center flex-wrap gap-2 mb-4">
+            <div>
+                @if (Model.VerificationStatus == "Rejected")
+                {
+                    <strong>Your verification was not approved.</strong>
+                    @if (!string.IsNullOrWhiteSpace(Model.RejectionReason))
+                    {
+                        <span> Reason: @Model.RejectionReason</span>
+                    }
+                }
+                else
+                {
+                    <strong>Your verification is waiting for review.</strong>
+                    <span> You'll get the Verified badge once it's approved.</span>
+                }
+            </div>
+            <a asp-action="Verify" class="btn btn-sm @(Model.VerificationStatus == "Rejected" ? "btn-danger" : "btn-primary") rounded-pill px-3">
+                @(Model.VerificationStatus == "Rejected" ? "Try again" : "View status")
+            </a>
+        </div>
+    }
+
+    <div class="row g-4">
+
+        <!-- ================= TRUST SCORE ================= -->
+        <div class="col-lg-4">
+            <div class="acc-card text-center">
+                <h5 class="section-title">Your trust score</h5>
+
+                <div class="ring" style="--score:@Model.TrustScore">
+                    <div class="ring-inner">
+                        <strong>@Model.TrustScore%</strong>
+                        <span>@scoreLabel</span>
+                    </div>
+                </div>
+
+                <p class="text-muted small mt-3 mb-0">
+                    A higher score means more people trust you. It grows as you complete your profile and get verified.
+                </p>
+            </div>
+        </div>
+
+        <!-- ================= CHECKLIST ================= -->
+        <div class="col-lg-8">
+            <div class="acc-card">
+                <div class="d-flex justify-content-between align-items-center">
+                    <h5 class="section-title mb-0">Build your trust</h5>
+                    <span class="text-muted small">@done of @steps.Count done</span>
+                </div>
+
+                <div class="progress my-3" style="height:8px; border-radius:20px;">
+                    <div class="progress-bar" style="width:@((int)(done * 100.0 / steps.Count))%; background:#2563eb;"></div>
+                </div>
+
+                @foreach (var s in steps)
+                {
+                    <div class="check-row">
+                        <div class="check-icon @(s.Done ? "done" : "todo")">
+                            <i class="bi @(s.Done ? "bi-check-lg" : "bi-circle")"></i>
+                        </div>
+                        <div>
+                            <div class="fw-semibold">@s.Label</div>
+                            @if (!s.Done && !string.IsNullOrEmpty(s.Hint))
+                            {
+                                <div class="text-muted small">@s.Hint</div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+        </div>
+
+        <!-- ================= QUICK LINKS ================= -->
+        <div class="col-lg-4">
+            <div class="acc-card">
+                <h5 class="section-title">Quick links</h5>
+
+                @if (isSeller)
+                {
+                    <a class="quick-link" asp-controller="Sellers" asp-action="MyAds"><i class="bi bi-megaphone"></i> My ads</a>
+                    <a class="quick-link" asp-controller="Sellers" asp-action="AddAds"><i class="bi bi-plus-lg"></i> Post a new ad</a>
+                }
+                else
+                {
+                    <a class="quick-link" asp-controller="Account" asp-action="Saved"><i class="bi bi-bookmark-fill"></i> Saved items</a>
+                    <a class="quick-link" asp-controller="Account" asp-action="Purchases"><i class="bi bi-cart3"></i> Purchases</a>
+                }
+
+                <a class="quick-link" asp-controller="Chat" asp-action="Index"><i class="bi bi-chat-dots"></i> Chats</a>
+                <a class="quick-link" asp-controller="Account" asp-action="Support"><i class="bi bi-headset"></i> Support</a>
+            </div>
+        </div>
+
+        <!-- ================= WALLET ================= -->
+        <div class="col-lg-4">
+            <div class="acc-card">
+                <h5 class="section-title">Wallet</h5>
+                <div class="display-6 fw-bold mb-1">@($"R{Model.WalletBalance:N2}")</div>
+                <p class="text-muted small mb-3">
+                    Safe payments are coming. Money will be held until buyer and seller both confirm the deal.
+                </p>
+                <span class="pill no">Coming soon</span>
+            </div>
+        </div>
+
+        <!-- ================= SECURITY ================= -->
+        <div class="col-lg-4">
+            <div class="acc-card">
+                <h5 class="section-title">Security</h5>
+
+                <div class="check-row">
+                    <div class="check-icon @(Model.TwoFactorEnabled ? "done" : "todo")">
+                        <i class="bi @(Model.TwoFactorEnabled ? "bi-check-lg" : "bi-shield")"></i>
+                    </div>
+                    <div>
+                        <div class="fw-semibold">Two-step login</div>
+                        <div class="text-muted small">@(Model.TwoFactorEnabled ? "Turned on" : "Not set up yet")</div>
+                    </div>
+                </div>
+
+                <div class="check-row">
+                    <div class="check-icon done"><i class="bi bi-check-lg"></i></div>
+                    <div>
+                        <div class="fw-semibold">Password</div>
+                        <div class="text-muted small">Protected</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

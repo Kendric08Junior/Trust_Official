@@ -1,0 +1,288 @@
+@model List<TRUST.Models.Ads>
+@{
+    ViewData["Title"] = "My Ads";
+
+    string StatusText(string s) => s switch
+    {
+        "UnderReview" => "Under review",
+        _ => s
+    };
+
+    // adId -> the people who chatted about that ad (filled in by the controller)
+    var buyersByAd = ViewBag.BuyersByAd as Dictionary<string, List<TRUST.Models.BuyerOption>>
+                     ?? new Dictionary<string, List<TRUST.Models.BuyerOption>>();
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 40px;
+    }
+
+    .add-btn {
+        background: linear-gradient(135deg, #2563eb, #7c3aed);
+        color: white;
+        border: none;
+        padding: 12px 24px;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: .3s;
+        text-decoration: none;
+    }
+
+        .add-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            color: white;
+        }
+
+    .ad-card {
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+        transition: .3s;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+        .ad-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+    .ad-thumb {
+        width: 100%;
+        height: 170px;
+        object-fit: cover;
+        background: #e2e8f0;
+    }
+
+    .ad-thumb-empty {
+        height: 170px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #f1f5f9;
+        color: #cbd5e1;
+        font-size: 2.5rem;
+    }
+
+    .ad-body {
+        padding: 20px 22px 22px;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .ad-price {
+        font-size: 1.2rem;
+        font-weight: 600;
+        color: #2563eb;
+    }
+
+    .status-badge {
+        padding: 5px 12px;
+        border-radius: 50px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+
+    .status-Active { background: #dcfce7; color: #166534; }
+    .status-Pending { background: #fef9c3; color: #854d0e; }
+    .status-UnderReview { background: #fee2e2; color: #991b1b; }
+    .status-Sold { background: #e2e8f0; color: #334155; }
+
+    .action-btn {
+        border-radius: 50px;
+        padding: 6px 14px;
+        font-size: 0.85rem;
+    }
+
+    /* "Mark sold" opens a small form right inside the card */
+    .sold-box summary {
+        list-style: none;
+        cursor: pointer;
+        text-align: center;
+    }
+
+        .sold-box summary::-webkit-details-marker {
+            display: none;
+        }
+
+    .sold-form {
+        margin-top: 8px;
+        padding: 12px;
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+    }
+
+    .empty-state {
+        text-align: center;
+        padding: 80px 20px;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+</style>
+
+<div class="container py-5">
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <div class="page-header">
+        <h2 class="fw-bold">My Ads</h2>
+
+        <a asp-controller="Sellers" asp-action="AddAds" class="add-btn">
+            <i class="bi bi-plus-lg me-1"></i> Add New Ad
+        </a>
+    </div>
+
+    @if (Model.Any())
+    {
+        <div class="row g-4">
+            @foreach (var ad in Model)
+            {
+                <div class="col-md-6 col-lg-4">
+                    <div class="ad-card">
+
+                        @if (ad.ImageUrls.Count > 0)
+                        {
+                            <img src="@ad.ImageUrls[0]" alt="@ad.Title" class="ad-thumb" />
+                        }
+                        else
+                        {
+                            <div class="ad-thumb-empty"><i class="bi bi-image"></i></div>
+                        }
+
+                        <div class="ad-body">
+
+                            <div class="d-flex justify-content-between align-items-start gap-2">
+                                <h5 class="fw-bold mb-1">@ad.Title</h5>
+                                <span class="status-badge status-@ad.Status">@StatusText(ad.Status)</span>
+                            </div>
+
+                            <div class="ad-price mb-1">@($"R{ad.Price:N0}")</div>
+
+                            <div class="text-muted mb-3">
+                                <i class="bi bi-eye"></i> @ad.Views views
+                                @if (ad.VideoUrls.Count > 0)
+                                {
+                                    <span class="ms-2"><i class="bi bi-play-circle"></i> Video</span>
+                                }
+                            </div>
+
+                            @if (ad.Status == "Sold" && !string.IsNullOrEmpty(ad.BuyerName))
+                            {
+                                <div class="small text-muted mb-3">
+                                    Sold to <strong>@ad.BuyerName</strong> for @($"R{(ad.SoldPrice ?? ad.Price):N0}")
+                                </div>
+                            }
+
+                            @if (ad.Status == "UnderReview")
+                            {
+                                <div class="small text-danger mb-3">
+                                    Other users reported this ad, so it is hidden while we review it.
+                                </div>
+                            }
+
+                            <div class="mt-auto">
+                                <div class="d-flex gap-2 mb-2">
+                                    <a asp-controller="Buyers" asp-action="Details" asp-route-id="@ad.Id"
+                                       class="btn btn-outline-secondary action-btn w-100">View</a>
+
+                                    <a asp-action="Edit" asp-route-id="@ad.Id"
+                                       class="btn btn-outline-primary action-btn w-100">Edit</a>
+                                </div>
+
+                                @if (ad.Status == "Active")
+                                {
+                                    var buyers = buyersByAd.TryGetValue(ad.Id, out var found)
+                                        ? found
+                                        : new List<TRUST.Models.BuyerOption>();
+
+                                    <details class="sold-box mb-2">
+                                        <summary class="btn btn-outline-success action-btn w-100">Mark sold</summary>
+
+                                        <form asp-action="SetStatus" method="post" class="sold-form">
+                                            <input type="hidden" name="id" value="@ad.Id" />
+                                            <input type="hidden" name="status" value="Sold" />
+
+                                            <label class="form-label small fw-semibold mb-1">Who bought it?</label>
+                                            <select name="buyerId" class="form-select form-select-sm" required>
+                                                <option value="" disabled selected>Choose...</option>
+                                                @foreach (var b in buyers)
+                                                {
+                                                    <option value="@b.Id">@b.Name</option>
+                                                }
+                                                <option value="none">Sold elsewhere (not through TRUST)</option>
+                                            </select>
+
+                                            @if (buyers.Count == 0)
+                                            {
+                                                <div class="form-text">No one has chatted about this ad on TRUST yet.</div>
+                                            }
+
+                                            <label class="form-label small fw-semibold mt-2 mb-1">Sold for (R)</label>
+                                            <input type="number" name="soldPrice" class="form-control form-control-sm"
+                                                   min="1" step="0.01" placeholder="@($"{ad.Price:0.##}")" />
+                                            <div class="form-text">Leave empty if it sold for the asking price.</div>
+
+                                            <button type="submit" class="btn btn-success btn-sm w-100 mt-2">Confirm sold</button>
+                                        </form>
+                                    </details>
+                                }
+
+                                <div class="d-flex gap-2">
+                                    @if (ad.Status == "Sold")
+                                    {
+                                        <form asp-action="SetStatus" method="post" class="w-100 m-0">
+                                            <input type="hidden" name="id" value="@ad.Id" />
+                                            <input type="hidden" name="status" value="Active" />
+                                            <button type="submit" class="btn btn-outline-success action-btn w-100">Relist</button>
+                                        </form>
+                                    }
+
+                                    <form asp-action="Delete" method="post" class="w-100 m-0"
+                                          onsubmit="return confirm('Delete this ad? This can\'t be undone.');">
+                                        <input type="hidden" name="id" value="@ad.Id" />
+                                        <button type="submit" class="btn btn-outline-danger action-btn w-100">Delete</button>
+                                    </form>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+    else
+    {
+        <div class="empty-state">
+            <h4 class="fw-bold mb-3">You haven't posted any ads yet</h4>
+            <p class="text-muted mb-4">Start selling by creating your first advertisement.</p>
+
+            <a asp-controller="Sellers" asp-action="AddAds" class="add-btn">
+                <i class="bi bi-plus-lg me-1"></i> Post Your First Ad
+            </a>
+        </div>
+    }
+
+</div>

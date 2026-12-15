@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "TRUST.Controllers.SecurityController",
+    "Method": "SaveFingerprint",
+    "RelativePath": "Security/SaveFingerprint",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "System.Object",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

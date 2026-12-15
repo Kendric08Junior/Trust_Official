@@ -1,0 +1,119 @@
+@model List<TRUST.Models.ReportedCommentRow>
+@{
+    ViewData["Title"] = "Admin - Reported comments";
+}
+
+<style>
+    body {
+        background: #f4f6f9;
+    }
+
+    .report-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.06);
+    }
+
+    .comment-quote {
+        border-left: 3px solid #fecaca;
+        padding: 6px 0 6px 14px;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+</style>
+
+<div class="container py-4">
+
+    <h2 class="fw-bold mb-3"><i class="bi bi-shield-lock me-2"></i> Admin</h2>
+
+    <ul class="nav nav-pills mb-4">
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="Admin" asp-action="Index">
+                Reported ads @await Component.InvokeAsync("AdminCount", new { kind = "reports" })
+            </a>
+        </li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Verifications">Verifications</a></li>
+        <li class="nav-item"><a class="nav-link" asp-controller="Admin" asp-action="Users">Users</a></li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="AdminBlocks" asp-action="Index">
+                Block reports @await Component.InvokeAsync("AdminCount", new { kind = "blocks" })
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" asp-controller="AdminReviews" asp-action="Index">
+                Reviews @await Component.InvokeAsync("AdminCount", new { kind = "reviews" })
+            </a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link active" asp-controller="AdminComments" asp-action="Index">
+                Comments @await Component.InvokeAsync("AdminCount", new { kind = "comments" })
+            </a>
+        </li>
+    </ul>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+
+    <p class="text-muted">
+        Comments that people reported. Delete the ones that break the rules, or keep the ones that are fine.
+    </p>
+
+    @if (Model.Count == 0)
+    {
+        <div class="text-center py-5 report-card">
+            <i class="bi bi-check2-circle" style="font-size:3rem; color:#22c55e;"></i>
+            <h5 class="fw-bold mt-3">Nothing to review</h5>
+            <p class="text-muted mb-0">No comments are waiting for a decision.</p>
+        </div>
+    }
+    else
+    {
+        <div class="d-flex flex-column gap-3">
+            @foreach (var r in Model)
+            {
+                <div class="report-card">
+                    <div class="d-flex justify-content-between align-items-start gap-2 flex-wrap">
+                        <div>
+                            <div class="fw-semibold">@r.CommentUserName</div>
+                            <div class="text-muted small">
+                                on <a asp-controller="Buyers" asp-action="Details" asp-route-id="@r.AdId" target="_blank">@r.AdTitle</a>
+                            </div>
+                        </div>
+                        <div class="text-danger fw-semibold small">
+                            @r.ReportCount @(r.ReportCount == 1 ? "report" : "reports")
+                        </div>
+                    </div>
+
+                    <div class="comment-quote my-3">@r.CommentText</div>
+
+                    <div class="small text-muted mb-3">
+                        Reason: @string.Join(", ", r.Reasons)
+                        <span class="mx-1">&bull;</span> Reported by @string.Join(", ", r.ReportedBy)
+                        <span class="mx-1">&bull;</span> @r.LatestAt.ToString("d MMM yyyy HH:mm")
+                    </div>
+
+                    <div class="d-flex flex-wrap gap-2">
+                        <form asp-action="Delete" method="post" class="m-0"
+                              onsubmit="return confirm('Delete this comment?');">
+                            <input type="hidden" name="adId" value="@r.AdId" />
+                            <input type="hidden" name="commentId" value="@r.CommentId" />
+                            <button type="submit" class="btn btn-danger btn-sm rounded-pill px-3">
+                                <i class="bi bi-trash me-1"></i> Delete comment
+                            </button>
+                        </form>
+
+                        <form asp-action="Keep" method="post" class="m-0">
+                            <input type="hidden" name="commentId" value="@r.CommentId" />
+                            <button type="submit" class="btn btn-success btn-sm rounded-pill px-3">
+                                <i class="bi bi-check-lg me-1"></i> Keep comment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            }
+        </div>
+    }
+</div>

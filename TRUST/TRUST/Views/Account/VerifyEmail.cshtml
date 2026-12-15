@@ -1,0 +1,79 @@
+@{
+    ViewData["Title"] = "Verify your email";
+
+    bool verified = ViewBag.Verified == true;
+    bool needed = ViewBag.Needed == true;
+    string email = ViewBag.Email as string ?? "";
+}
+
+<div class="container py-4" style="max-width: 640px;">
+
+    <div class="card border-0 shadow-sm p-4" style="border-radius: 20px;">
+
+        @if (TempData["Success"] != null)
+        {
+            <div class="alert alert-success">@TempData["Success"]</div>
+        }
+        @if (TempData["Error"] != null)
+        {
+            <div class="alert alert-warning">@TempData["Error"]</div>
+        }
+
+        @if (verified)
+        {
+            <div class="text-center py-3">
+                <i class="bi bi-patch-check-fill text-success" style="font-size:3rem;"></i>
+                <h3 class="fw-bold mt-2">Your email is confirmed</h3>
+                <p class="text-muted">You can post ads, start chats and comment.</p>
+
+                <form asp-action="CheckVerification" method="post" class="d-inline">
+                    <button type="submit" class="btn btn-primary rounded-pill px-4">Continue</button>
+                </form>
+            </div>
+        }
+        else
+        {
+            <div class="text-center mb-3">
+                <i class="bi bi-envelope-check text-primary" style="font-size:3rem;"></i>
+                <h3 class="fw-bold mt-2">Confirm your email</h3>
+            </div>
+
+            @if (needed)
+            {
+                <div class="alert alert-info">
+                    You need to confirm your email before you can do that.
+                </div>
+            }
+
+            <p>
+                We sent a link to <strong>@email</strong>. Open it to confirm that this email is yours.
+            </p>
+
+            <ul class="small text-muted ps-3">
+                <li>The email can take a few minutes. Check your <strong>spam or junk</strong> folder too.</li>
+                <li>After you open the link, come back here and press <strong>I've confirmed it</strong>.</li>
+            </ul>
+
+            <div class="d-flex flex-wrap gap-2 mt-3">
+                <form asp-action="CheckVerification" method="post" class="m-0">
+                    <button type="submit" class="btn btn-primary rounded-pill px-4">
+                        <i class="bi bi-check2-circle me-1"></i> I've confirmed it
+                    </button>
+                </form>
+
+                <form asp-action="ResendVerification" method="post" class="m-0">
+                    <button type="submit" class="btn btn-outline-secondary rounded-pill px-4">
+                        <i class="bi bi-arrow-repeat me-1"></i> Send the email again
+                    </button>
+                </form>
+            </div>
+
+            <hr class="my-4" />
+
+            <div class="small text-muted">
+                Wrong email address? Log out and create the account again with the right one.
+                Until you confirm, you can still browse, save items and watch Flash.
+            </div>
+        }
+    </div>
+</div>
